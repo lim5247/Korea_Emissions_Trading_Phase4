@@ -1,0 +1,438 @@
+﻿sbti_id,company_name,isin,stock_code,sector,status,target,type,scope,target_value,base_year,target_year,target_wording,date_published
+40028104,ALTEOGEN,KR7196170005,196170,"Pharmaceuticals, Biotechnology and Life Sciences",Active,,,,,,,,2025-08-21 01:00:00
+40028104,ALTEOGEN,KR7196170005,196170,"Pharmaceuticals, Biotechnology and Life Sciences",Validated Targets,,,,,,,,2025-08-21 01:00:00
+40013440,AMOREPACIFIC CORPORATION,KR7090430000,090430,"Consumer Durables, Household and Personal Products",Validated Targets,,,,,,,,2022-07-28 01:00:00
+40013440,AMOREPACIFIC CORPORATION,KR7090430000,090430,"Consumer Durables, Household and Personal Products",Other,Net-zero,Net-zero,1+2+3,,2020.0,2050.0,Amorepacific Corporation commits to reach net-zero greenhouse gas emissions across the value chain by 2050.,2024-07-04 01:00:00
+40013440,AMOREPACIFIC CORPORATION,KR7090430000,090430,"Consumer Durables, Household and Personal Products",Other,Near-term,Absolute,1+2,48.9%,2020.0,2030.0,Amorepacific Corporation commits to reduce absolute scope 1 and 2 emissions 48.9% by 2030 from a 2020 base year.,2024-07-04 01:00:00
+40013440,AMOREPACIFIC CORPORATION,KR7090430000,090430,"Consumer Durables, Household and Personal Products",Other,Near-term,Renewable electricity,2,100%,2020.0,2025.0,Amorepacific Corporation also commits to increase active annual sourcing of renewable electricity from 3.4% in 2020 to 100% by 2025.,2024-07-04 01:00:00
+40013440,AMOREPACIFIC CORPORATION,KR7090430000,090430,"Consumer Durables, Household and Personal Products",Other,Near-term,Absolute,3,25%,2020.0,2030.0,Amorepacific Corporation further commits to reduce absolute scope 3 emissions from purchased goods and services and end-of-life treatment of sold products 25% by 2030 from a 2020 base year.,2024-07-04 01:00:00
+40013440,AMOREPACIFIC CORPORATION,KR7090430000,090430,"Consumer Durables, Household and Personal Products",Other,Near-term,Renewable electricity,2,100%,2020.0,2030.0,Amorepacific Corporation commits to continue active annual sourcing of 100% renewable electricity through 2030.,2024-07-04 01:00:00
+40013440,AMOREPACIFIC CORPORATION,KR7090430000,090430,"Consumer Durables, Household and Personal Products",Other,Long-term,Absolute,1+2,90%,2020.0,2050.0,Amorepacific Corporation commits to reduce absolute scope 1 and 2 GHG emissions 90% by 2050 from a 2020 base year.,2024-07-04 01:00:00
+40013440,AMOREPACIFIC CORPORATION,KR7090430000,090430,"Consumer Durables, Household and Personal Products",Other,Long-term,Absolute,3,90%,2020.0,2050.0,Amorepacific Corporation also commits to reduce absolute scope 3 GHG emissions from purchased goods and services and end-of-life treatment of sold products 90% within the same timeframe.,2024-07-04 01:00:00
+40013440,AMOREPACIFIC CORPORATION,KR7090430000,090430,"Consumer Durables, Household and Personal Products",Validated Targets,,,,,,,,2022-07-28 01:00:00
+40007398,BNK Financial Group,KR7138930003,138930,"Banks, Diverse Financials, Insurance",Extended,,,,,,,,2022-03-22 01:00:00
+40007398,BNK Financial Group,KR7138930003,138930,"Banks, Diverse Financials, Insurance",Other,Near-term,Absolute,1+2,42%,2022.0,2030.0,BNK Financial Group commits to reduce absolute scope 1 and 2 GHG emissions 42% by FY2030 from a FY2022 base year.,2024-05-16 01:00:00
+40007398,BNK Financial Group,KR7138930003,138930,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,71.1%,2022.0,2030.0,"SDA:
+BNK Financial Group commits to reduce its electricity generation project finance portfolio GHG emissions 71.1% per MWh by FY2030 from a FY2022 base year.",2024-05-16 01:00:00
+40007398,BNK Financial Group,KR7138930003,138930,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,64.8%,2022.0,2030.0,"SDA:
+BNK Financial Group commits to reduce its commercial real estate loan portfolio GHG emissions 64.8% per square meter by FY2030 from a FY2022 base year.",2024-05-16 01:00:00
+40007398,BNK Financial Group,KR7138930003,138930,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,71.1%,2022.0,2030.0,"SDA:
+BNK Financial Group commits to reduce GHG emissions from the electricity generation sector within its corporate loan, corporate bond and private equity portfolio 71.1% per MWh by FY2030 from a FY2022 base year.",2024-05-16 01:00:00
+40007398,BNK Financial Group,KR7138930003,138930,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,20.2%,2022.0,2030.0,"SDA:
+BNK Financial Group commits to reduce GHG emissions from the cement sector within its corporate loan, SME loan and short-term loan portfolio 20.2% per ton of cementitious material by FY2030 from a FY2022 base year.",2024-05-16 01:00:00
+40007398,BNK Financial Group,KR7138930003,138930,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.73°C,2022.0,2027.0,"Temperature Rating:
+BNK Financial Group commits to align its scope1 + 2 portfolio temperature score by invested value within the aluminum sector of its corporate loan, SME loan, short-term loan and private equity portfolio from 3.2°C in FY2022 to 2.73°C by FY2027.",2024-05-16 01:00:00
+40007398,BNK Financial Group,KR7138930003,138930,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.73°C,2022.0,2027.0,"Temperature Rating:
+BNK Financial Group commits to align its scope 1 + 2 + 3 portfolio temperature score by invested value within the aluminum sector of its corporate loan, SME loan, short-term loan and private equity portfolio from 3.2°C in FY2022 to 2.73°C by FY2027.",2024-05-16 01:00:00
+40007398,BNK Financial Group,KR7138930003,138930,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.73°C,2022.0,2027.0,"Temperature Rating:
+BNK Financial Group commits to align its scope 1 + 2 portfolio temperature score by invested value within the chemical sector of its corporate loan, SME loan, short-term loan and private equity portfolio from 3.2°C in FY2022 to 2.73°C by FY2027.",2024-05-16 01:00:00
+40007398,BNK Financial Group,KR7138930003,138930,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.73°C,2022.0,2027.0,"Temperature Rating:
+BNK Financial Group commits to align its scope 1 + 2 + 3 portfolio temperature score by invested value within the chemical sector of its corporate loan, SME loan, short-term loan and private equity portfolio from 3.2°C in FY2022 to 2.73°C by FY2027.",2024-05-16 01:00:00
+40007398,BNK Financial Group,KR7138930003,138930,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.73°C,2022.0,2027.0,"Temperature Rating:
+BNK Financial Group commits to align its scope 1 + 2 portfolio temperature score by invested value within the iron and steel sector of its corporate loan, SME loan, short-term loan and private equity portfolio from 3.2°C in FY2022 to 2.73°C by FY2027.",2024-05-16 01:00:00
+40007398,BNK Financial Group,KR7138930003,138930,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.73°C,2022.0,2027.0,"Temperature Rating:
+BNK Financial Group commits to align its scope 1 + 2 + 3 portfolio temperature score by invested value within the iron and steel sector of its corporate loan, SME loan, short-term loan and private equity portfolio from 3.2°C in FY2022 to 2.73°C by FY2027.",2024-05-16 01:00:00
+40007398,BNK Financial Group,KR7138930003,138930,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.73°C,2022.0,2027.0,"Temperature Rating:
+BNK Financial Group commits to align its scope 1 + 2 portfolio temperature score by invested value within the pulp and paper sector of its corporate loan, SME loan, short-term loan and private equity portfolio from 3.2°C in FY2022 to 2.73°C by FY2027.",2024-05-16 01:00:00
+40007398,BNK Financial Group,KR7138930003,138930,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.73°C,2022.0,2027.0,"Temperature Rating:
+BNK Financial Group commits to align its scope 1 + 2 + 3 portfolio temperature score by invested value within the pulp and paper sector of its corporate loan, SME loan, short-term loan and private equity portfolio from 3.2°C in FY2022 to 2.73°C by FY2027.",2024-05-16 01:00:00
+40007398,BNK Financial Group,KR7138930003,138930,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.27°C,2022.0,2027.0,"Temperature Rating:
+BNK Financial Group commits to align its scope 1 + 2 portfolio temperature score by invested value within the fossil fuel sector of its corporate loan, corporate bond and private equity portfolio from 2.56°C in FY2022 to 2.27°C by FY2027.",2024-05-16 01:00:00
+40007398,BNK Financial Group,KR7138930003,138930,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.70°C,2022.0,2027.0,"Temperature Rating:
+BNK Financial Group commits to align its scope 1 + 2 + 3 portfolio temperature score by invested value within the fossil fuel sector of its corporate loan, corporate bond and private equity portfolio from 3.17°C in FY2022 to 2.70°C by FY2027.",2024-05-16 01:00:00
+40007398,BNK Financial Group,KR7138930003,138930,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.73°C,2022.0,2027.0,"Temperature Rating:
+BNK Financial Group commits to align its scope 1 + 2 portfolio temperature score by invested value within the transportation (passenger) sector of its corporate loan, SME loan, short-term loan, corporate bond and private equity portfolio from 3.2°C in FY2022 to 2.73°C by FY2027.",2024-05-16 01:00:00
+40007398,BNK Financial Group,KR7138930003,138930,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.73°C,2022.0,2027.0,"Temperature Rating:
+BNK Financial Group commits to align its scope 1 + 2 + 3 portfolio temperature score by invested value within the transportation(passenger) sector of its corporate loan, SME loan, short-term loan, corporate bond and private equity portfolio from 3.2°C in FY2022 to 2.73°C by FY2027.",2024-05-16 01:00:00
+40007398,BNK Financial Group,KR7138930003,138930,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.73°C,2022.0,2027.0,"Temperature Rating:
+BNK Financial Group commits to align its scope 1 + 2 portfolio temperature score by invested value within the transportation (freight) sector of its corporate loan and short-term loan portfolio from 3.2°C in FY2022 to 2.73°C by FY2027.",2024-05-16 01:00:00
+40007398,BNK Financial Group,KR7138930003,138930,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.73°C,2022.0,2027.0,"Temperature Rating:
+BNK Financial Group commits to align its scope 1 + 2 + 3 portfolio temperature score by invested value within the transportation (freight) sector of its corporate loan and short-term loan portfolio from 3.2°C in FY2022 to 2.73°C by FY2027.",2024-05-16 01:00:00
+40007398,BNK Financial Group,KR7138930003,138930,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.73°C,2022.0,2027.0,"Temperature Rating:
+BNK Financial Group commits to align its scope 1 + 2 portfolio temperature score by invested value within the transportation(auto-manufacturing) sector of its corporate loan, SME loan and short-term loan portfolio from 3.2°C in FY2022 to 2.73°C by FY2027.",2024-05-16 01:00:00
+40007398,BNK Financial Group,KR7138930003,138930,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.73°C,2022.0,2027.0,"Temperature Rating:
+BNK Financial Group commits to align its scope 1 + 2 + 3 portfolio temperature score by invested value within the transportation(auto-manufacturing) sector of its corporate loan, SME loan and short-term loan portfolio from 3.2°C in FY2022 to 2.73°C by FY2027.",2024-05-16 01:00:00
+40007398,BNK Financial Group,KR7138930003,138930,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.71°C,2022.0,2027.0,"Temperature Rating:
+BNK Financial Group commits to align its scope 1 + 2 portfolio temperature score by invested value within other sectors of its corporate loan, SME loan, short-term loan, corporate bond and private equity portfolio from 3.18°C in FY2022 to 2.71°C by FY2027.",2024-05-16 01:00:00
+40007398,BNK Financial Group,KR7138930003,138930,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.71°C,2022.0,2027.0,"Temperature Rating:
+BNK Financial Group commits to align its scope 1 + 2 + 3 portfolio temperature score by invested value within other sectors of its corporate loan, SME loan, short-term loan, corporate bond and private equity portfolio portfolio from 3.18°C in FY2022 to 2.71°C by FY2027.",2024-05-16 01:00:00
+40007398,BNK Financial Group,KR7138930003,138930,"Banks, Diverse Financials, Insurance",Validated Targets,,,,,,,,2022-03-22 01:00:00
+40032083,DAEDUCK ELECTRONICS,KR735320K011,35320K,Technology Hardware and Equipment,Active,,,,,,,,2025-12-18 01:00:00
+40000570,DGB FINANCIAL GROUP,KR7139130009,139130,"Banks, Diverse Financials, Insurance",Other,Near-term,Absolute,1+2,42%,2021.0,2030.0,DGB Financial Group commits to reduce absolute scope 1 and 2 GHG emissions 42% by 2030 from a 2021 base year.,2022-09-22 01:00:00
+40000570,DGB FINANCIAL GROUP,KR7139130009,139130,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,74%,2021.0,2030.0,SDA: DGB Financial Group commits to reduce GHG emissions from its electricity generation project finance portfolio 74% per MWh by 2030 from a 2021 base year.,2022-09-22 01:00:00
+40000570,DGB FINANCIAL GROUP,KR7139130009,139130,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,68%,2021.0,2030.0,SDA: DGB Financial Group commits to reduce GHG emissions from the commercial real estate sector within its corporate loan portfolio 68% per square meter by 2030 from a 2021 base year.,2022-09-22 01:00:00
+40000570,DGB FINANCIAL GROUP,KR7139130009,139130,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,74%,2021.0,2030.0,SDA: DGB Financial Group commits to reduce GHG emissions from the electricity generation sector within its corporate loan portfolio 74% per MWh by 2030 from a 2021 base year,2022-09-22 01:00:00
+40000570,DGB FINANCIAL GROUP,KR7139130009,139130,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.66°C,2021.0,2027.0,TR: DGB Financial Group commits to align its scope 1 + 2 portfolio temperature score by invested value within the SME and other long-term corporate loan portfolio from 3.2°C in 2021 to 2.66°C by 2027.,2022-09-22 01:00:00
+40000570,DGB FINANCIAL GROUP,KR7139130009,139130,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.66°C,2021.0,2027.0,"TR:
+DGB Financial Group commits to align its scope 1 + 2 + 3 portfolio temperature score by invested value within the SME and other long-term corporate loan portfolio from 3.2°C in 2021 to 2.66°C by 2027",2022-09-22 01:00:00
+40000570,DGB FINANCIAL GROUP,KR7139130009,139130,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.15°C,2021.0,2027.0,TR: DGB Financial Group commits to align its scope 1 + 2 portfolio temperature score by invested value within the exchange traded funds from 2.45°C in 2021 to 2.15°C by 2027.,2022-09-22 01:00:00
+40000570,DGB FINANCIAL GROUP,KR7139130009,139130,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.49°C,2021.0,2027.0,"TR:
+DGB Financial Group commits to align its scope 1 + 2 + 3 portfolio temperature score by invested value within the exchange traded funds from 2.96°C in 2021 to 2.49°C by 2027.",2022-09-22 01:00:00
+40000570,DGB FINANCIAL GROUP,KR7139130009,139130,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,1.84°C,2021.0,2027.0,TR: DGB Financial Group commits to align its scope 1 + 2 portfolio temperature score by invested value within the corporate bond portfolio from 2.01°C in 2021 to 1.84°C by 2027.,2022-09-22 01:00:00
+40000570,DGB FINANCIAL GROUP,KR7139130009,139130,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.32°C,2021.0,2027.0,"TR:
+DGB Financial Group commits to align its scope 1 + 2 + 3 portfolio temperature score by invested value within the corporate bond portfolio from 2.71°C in 2021 to 2.32°C by 2027.",2022-09-22 01:00:00
+40000570,DGB FINANCIAL GROUP,KR7139130009,139130,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,67%,2021.0,2030.0,SDA: DGB Financial Group commits to reduce GHG emissions from the investments in REITs and real estate mutual fund within its listed equity and bonds portfolio 67% per square meter by 2030 from a 2021 base year.,2022-09-22 01:00:00
+40009036,Hana Financial Group,KR7086790003,086790,"Banks, Diverse Financials, Insurance",Extended,,,,,,,,2022-06-09 01:00:00
+40009036,Hana Financial Group,KR7086790003,086790,"Banks, Diverse Financials, Insurance",Other,Near-term,Absolute,1+2,42%,2020.0,2030.0,"Hana Financial Group commits to reduce absolute scope 1 and 2 GHG
+emissions 42% by 2030 from a 2020 base year.",2022-10-06 01:00:00
+40009036,Hana Financial Group,KR7086790003,086790,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,47%,2020.0,2030.0,"SDA:
+Hana Financial Group commits to reduce GHG
+emissions from its electricity generation project
+finance portfolio 47% per kWh by 2030 from a 2020
+base year.",2022-10-06 01:00:00
+40009036,Hana Financial Group,KR7086790003,086790,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,51%,2020.0,2030.0,"SDA: Hana Financial Group commits to reduce GHG
+emissions from the commercial real estate sector
+within its corporate loan portfolio 51% per square
+meter by 2030 from a 2020 base year.",2022-10-06 01:00:00
+40009036,Hana Financial Group,KR7086790003,086790,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,47%,2020.0,2030.0,"SDA: Hana Financial Group commits to reduce GHG
+emissions from the electricity generation sector
+within its corporate loan, listed equity, and corporate
+bond portfolios 47% per kWh by 2030 from a 2020
+base year.",2022-10-06 01:00:00
+40009036,Hana Financial Group,KR7086790003,086790,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,39%,2020.0,2030.0,SDA: Hana Financial Group commits to reduce GHG emissions from the pulp and paper sector within its corporate loan and listed equity portfolios 39% per ton by 2030 from a 2020 base year.,2022-10-06 01:00:00
+40009036,Hana Financial Group,KR7086790003,086790,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,32%,2020.0,2030.0,SDA: Hana Financial Group commits to reduce GHG emissions from the aluminium sector within its corporate loan portfolio 32% per ton by 2030 from a 2020 base year.,2022-10-06 01:00:00
+40009036,Hana Financial Group,KR7086790003,086790,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,26%,2020.0,2030.0,"SDA:
+Hana Financial Group commits to reduce GHG emissions from the iron and steel sector within its corporate loan, listed equity, and corporate bond portfolio 26% per ton by 2030 from a 2020 base year.",2022-10-06 01:00:00
+40009036,Hana Financial Group,KR7086790003,086790,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,15%,2020.0,2030.0,SDA: Hana Financial Group commits to reduce GHG emissions from the cement sector within its corporate loan and listed equity portfolios 15% per ton by 2030 from a 2020 base year.,2022-10-06 01:00:00
+40009036,Hana Financial Group,KR7086790003,086790,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.79°C,2020.0,2025.0,TR: Hana Financial Group commits to align its scope 1 + 2 portfolio temperature score by loan value within its other long-term corporate loan portfolio from 3.14°C in 2020 to 2.79°C by 2025.,2022-10-06 01:00:00
+40009036,Hana Financial Group,KR7086790003,086790,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,1.75°C,2020.0,2040.0,TR: Hana Financial Group commits to align its scope 1 + 2 portfolio temperature score by loan value within its other long-term corporate loan portfolio from 3.14°C in 2020 to 1.75°C by 2040.,2022-10-06 01:00:00
+40009036,Hana Financial Group,KR7086790003,086790,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.87°C,2020.0,2025.0,TR: Hana Financial Group commits to align its scope 1 + 2 + 3 portfolio temperature score by loan value within its other long-term corporate loan portfolio from 3.16°C in 2020 to 2.87°C by 2025.,2022-10-06 01:00:00
+40009036,Hana Financial Group,KR7086790003,086790,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.00°C,2020.0,2040.0,TR: Hana Financial Group commits to align its scope 1 + 2 + 3 portfolio temperature score by loan value within its other long-term corporate loan portfolio from 3.16°C in 2020 to 2.0°C by 2040.,2022-10-06 01:00:00
+40009036,Hana Financial Group,KR7086790003,086790,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.61°C,2020.0,2025.0,TR: Hana Financial Group commits to align its scope 1 + 2 portfolio temperature score by invested value within the remainder of its listed equity and private equity portfolio from 2.89°C in 2020 to 2.61°C by 2025.,2022-10-06 01:00:00
+40009036,Hana Financial Group,KR7086790003,086790,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,1.75°C,2020.0,2040.0,TR: Hana Financial Group commits to align its scope 1 + 2 portfolio temperature score by invested value within the remainder of its listed equity and private equity portfolio from 2.89°C in 2020 to 1.75°C by 2040.,2022-10-06 01:00:00
+40009036,Hana Financial Group,KR7086790003,086790,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.68°C,2020.0,2025.0,"TR:
+Hana Financial Group commits to align its scope 1 + 2 + 3 portfolio temperature score by invested value within the remainder of its listed equity portfolio from 2.90°C in 2020 to 2.68°C by 2025.",2022-10-06 01:00:00
+40009036,Hana Financial Group,KR7086790003,086790,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.00°C,2020.0,2040.0,"TR:
+Hana Financial Group commits to align its scope 1 + 2 + 3 portfolio temperature score by invested value within the remainder of its listed equity portfolio from 2.90°C in 2020 to 2.0°C by 2040.",2022-10-06 01:00:00
+40009036,Hana Financial Group,KR7086790003,086790,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.78°C,2020.0,2025.0,"TR:
+Hana Financial Group commits to align its scope 1 + 2 portfolio temperature score by invested value within the remainder of its corporate bond portfolio from 3.13°C in 2020 to 2.78°C by 2025.",2022-10-06 01:00:00
+40009036,Hana Financial Group,KR7086790003,086790,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,1.75°C,2020.0,2040.0,"TR:
+Hana Financial Group commits to align its scope 1 + 2 portfolio temperature score by invested value within the remainder of its corporate bond portfolio from 3.13°C in 2020 to 1.75°C by 2040.",2022-10-06 01:00:00
+40009036,Hana Financial Group,KR7086790003,086790,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.85°C,2020.0,2025.0,TR: Hana Financial Group commits to align its scope 1 + 2 + 3 portfolio temperature score by invested value within the remainder of its corporate bond portfolio from 3.14°C in 2020 to 2.85°C by 2025.,2022-10-06 01:00:00
+40009036,Hana Financial Group,KR7086790003,086790,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.00°C,2020.0,2040.0,TR: Hana Financial Group commits to align its scope 1 + 2 + 3 portfolio temperature score by invested value within the remainder of its corporate bond portfolio from 3.14°C in 2020 to 2.0°C by 2040.,2022-10-06 01:00:00
+40009036,Hana Financial Group,KR7086790003,086790,"Banks, Diverse Financials, Insurance",Validated Targets,,,,,,,,2022-06-09 01:00:00
+40004239,"Hankook Tire & Technology Co., Ltd.",KR7000240002,000240,Tires,Validated Targets,,,,,,,,2022-03-31 01:00:00
+40004239,"Hankook Tire & Technology Co., Ltd.",KR7000240002,000240,Tires,Other,Net-zero,Net-zero,1+2+3,,2019.0,2050.0,Hankook Tire & Technology commits to reach net-zero greenhouse gas emissions across the value chain by 2050 from a 2019 base year.,2023-08-17 01:00:00
+40004239,"Hankook Tire & Technology Co., Ltd.",KR7000240002,000240,Tires,Other,Near-term,Absolute,1+2,46.2%,2019.0,2030.0,Hankook Tire & Technology commits to reduce absolute scope 1 and 2 GHG emissions 46.2% by 2030 from a 2019 base year.,2023-08-17 01:00:00
+40004239,"Hankook Tire & Technology Co., Ltd.",KR7000240002,000240,Tires,Other,Near-term,Absolute,3,27.5%,2019.0,2030.0,Hankook Tire & Technology also commits to reduce absolute scope 3 GHG emissions 27.5% within the same timeframe.,2023-08-17 01:00:00
+40004239,"Hankook Tire & Technology Co., Ltd.",KR7000240002,000240,Tires,Other,Long-term,Absolute,1+2,90%,2019.0,2050.0,Hankook Tire & Technology commits to reduce absolute scope 1 and 2 GHG emissions 90% by 2050 from a 2019 base year.,2023-08-17 01:00:00
+40004239,"Hankook Tire & Technology Co., Ltd.",KR7000240002,000240,Tires,Other,Long-term,Absolute,3,90%,2019.0,2050.0,Hankook Tire & Technology also commits to reduce absolute scope 3 GHG emissions 90% within the same timeframe.,2023-08-17 01:00:00
+40004239,"Hankook Tire & Technology Co., Ltd.",KR7000240002,000240,Tires,Validated Targets,,,,,,,,2022-03-31 01:00:00
+40010476,Hanon Systems,KR7018880005,018880,Automobiles and Components,Validated Targets,,,,,,,,2023-01-05 01:00:00
+40010476,Hanon Systems,KR7018880005,018880,Automobiles and Components,Other,Net-zero,Net-zero,1+2+3,,2019.0,2050.0,Hanon Systems commits to reach net-zero greenhouse gas emissions across the value chain by 2050.,2024-11-07 01:00:00
+40010476,Hanon Systems,KR7018880005,018880,Automobiles and Components,Other,Near-term,Absolute,1+2,50%,2019.0,2030.0,Hanon Systems commits to reduce absolute scope 1 and 2 GHG emissions 50% by 2030 from 2019 base year.,2024-11-07 01:00:00
+40010476,Hanon Systems,KR7018880005,018880,Automobiles and Components,Other,Near-term,Intensity,3,55%,2019.0,2030.0,Hanon Systems commits to reduce scope 3 GHG emissions from purchased goods and services 55% per ton of purchased raw material by 2030 from 2019 base year.,2024-11-07 01:00:00
+40010476,Hanon Systems,KR7018880005,018880,Automobiles and Components,Other,Near-term,Engagement,3,70%,2019.0,2028.0,"Hanon Systems commits that 70% of its customers by revenue covering use of sold products, will have science-based targets by 2028.",2024-11-07 01:00:00
+40010476,Hanon Systems,KR7018880005,018880,Automobiles and Components,Other,Long-term,Absolute,1+2,90%,2019.0,2040.0,Hanon Systems commits to reduce absolute scope 1 and 2 GHG emissions 90% by 2040 from 2019 base year.,2024-11-07 01:00:00
+40010476,Hanon Systems,KR7018880005,018880,Automobiles and Components,Other,Long-term,Absolute,3,90%,2019.0,2050.0,Hanon Systems commits to reduce absolute scope 3 GHG emissions 90% by 2050 from 2019 base year.,2024-11-07 01:00:00
+40010476,Hanon Systems,KR7018880005,018880,Automobiles and Components,Validated Targets,,,,,,,,2023-01-05 01:00:00
+40017915,"HANSAE CO., LTD.",KR7105630008,105630,"Textiles, Apparel, Footwear and Luxury Goods",Active,,,,,,,,2025-01-09 01:00:00
+40012376,HS Hyosung Advanced Materials Corporation,KR7004800009,004800,Chemicals,Validated Targets,,,,,,,,2023-01-05 01:00:00
+40012376,HS Hyosung Advanced Materials Corporation,KR7004800009,004800,Chemicals,Other,Near-term,Absolute,1+2,42%,2021.0,2030.0,Hyosung Advanced Materials Corporation commits to reduce absolute scope 1 and 2 GHG emissions 42% by 2030 from a 2021 base year.,2025-02-06 01:00:00
+40012376,HS Hyosung Advanced Materials Corporation,KR7004800009,004800,Chemicals,Other,Near-term,Absolute,3,25%,2021.0,2030.0,Hyosung Advanced Materials Corporation also commits to reduce absolute scope 3 GHG emissions from purchased goods and services and fuel- and energy-related activities 25% within the same timeframe.,2025-02-06 01:00:00
+40012376,HS Hyosung Advanced Materials Corporation,KR7004800009,004800,Chemicals,Other,Near-term,Engagement,3,60%,2021.0,2028.0,Hyosung Advanced Materials Corporation further commits that 60% of its suppliers by spend covering purchased goods and services will have science-based targets by 2028.,2025-02-06 01:00:00
+40007146,Hwaseung R&A,KR7378850002,378850,Automobiles and Components,Removed,,,,,,,,2024-01-18 01:00:00
+40011334,HYUNDAI Engineering & Construction,KR7000720003,000720,Construction and Engineering,Validated Targets,,,,,,,,2022-12-08 01:00:00
+40011334,HYUNDAI Engineering & Construction,KR7000720003,000720,Construction and Engineering,Other,Near-term,Absolute,1+2,46.2%,2019.0,2030.0,Hyundai E&C commits to reduce absolute scope 1 and 2 GHG emissions 46.2% by 2030 from a 2019 base year.,2023-08-24 01:00:00
+40011334,HYUNDAI Engineering & Construction,KR7000720003,000720,Construction and Engineering,Other,Near-term,Absolute,3,25%,2019.0,2030.0,"Hyundai E&C also commits to reduce absolute scope 3 GHG emissions from purchased goods and services, upstream transportation and distribution, use of sold products and investments 25% within the same timeframe.",2023-08-24 01:00:00
+40014793,"HYUNDAI MOBIS Co., Ltd.",KR7012330007,012330,Automobiles and Components,Extended,,,,,,,,2021-10-21 01:00:00
+40014793,"HYUNDAI MOBIS Co., Ltd.",KR7012330007,012330,Automobiles and Components,Other,Near-term,Absolute,1+2,46.2%,2019.0,2030.0,"HYUNDAI MOBIS Co., Ltd. commits to reduce absolute scope 1 and 2 GHG emissions 46.2% by FY2030 from a FY2019 base year.",2025-07-03 01:00:00
+40014793,"HYUNDAI MOBIS Co., Ltd.",KR7012330007,012330,Automobiles and Components,Other,Near-term,Intensity,3,55%,2019.0,2030.0,"HYUNDAI MOBIS Co., Ltd. also commits to reduce scope 3 GHG emissions from purchased goods and services 55% per million KRW value added within the same timeframe.",2025-07-03 01:00:00
+40014793,"HYUNDAI MOBIS Co., Ltd.",KR7012330007,012330,Automobiles and Components,Validated Targets,,,,,,,,2021-10-21 01:00:00
+40028111,Hyundai Motor Company,KR7005380001,005380,Automobiles and Components,Validated Targets,,,,,,,,2025-08-21 01:00:00
+40028111,Hyundai Motor Company,KR7005380001,005380,Automobiles and Components,Other,Near-term,Absolute,3,63%,2024.0,2035.0,"Hyundai Motor Company commits to reduce absolute well-to-wheel scope 3 GHG emissions from use of sold Light duty vehicles, Buses, Mini-buses, Medium freight trucks and Heavy freight trucks 63.0% by 2035 from a 2024 base year.",2025-12-04 01:00:00
+40028111,Hyundai Motor Company,KR7005380001,005380,Automobiles and Components,Other,Near-term,Absolute,1+2,42%,2024.0,2030.0,Hyundai Motor Company commits to reduce absolute scope 1 and 2 GHG emissions 42.0% by 2030 from a 2024 base year.,2025-12-04 01:00:00
+40028111,Hyundai Motor Company,KR7005380001,005380,Automobiles and Components,Other,Near-term,ICE Phaseout,3,,2024.0,2040.0,Hyundai Motor Company commits to work toward the phase out of new internal combustion engine vehicles by 2035 in leading markets and by 2040 globally.,2025-12-04 01:00:00
+40010529,Industrial Bank of Korea (IBK),KR7024110009,024110,"Banks, Diverse Financials, Insurance",Validated Targets,,,,,,,,2021-04-15 01:00:00
+40010529,Industrial Bank of Korea (IBK),KR7024110009,024110,"Banks, Diverse Financials, Insurance",Other,Near-term,Absolute,1+2,42%,2021.0,2030.0,IBK commits to reduce absolute scope 1 and scope 2 GHG emissions 42% by 2030 from a 2021 base year.,2024-01-18 01:00:00
+40010529,Industrial Bank of Korea (IBK),KR7024110009,024110,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,73.7%,2021.0,2030.0,"SDA:
+IBK commits to reduce its electricity generation project finance portfolio GHG emissions 73.7% per kWh by 2030 from a 2021 base year.",2024-01-18 01:00:00
+40010529,Industrial Bank of Korea (IBK),KR7024110009,024110,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,68.1%,2021.0,2030.0,"SDA:
+IBK commits to reduce GHG emissions from the commercial real estate sector within its corporate loan portfolio 68.1% per square meter by 2030 from a 2021 base year.",2024-01-18 01:00:00
+40010529,Industrial Bank of Korea (IBK),KR7024110009,024110,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,73%,2021.0,2030.0,"SDA:
+IBK commits to reduce its GHG emissions from the electricity generation sector within its corporate loan portfolio 73.0% per kWh by 2030 from a 2021 base year.",2024-01-18 01:00:00
+40010529,Industrial Bank of Korea (IBK),KR7024110009,024110,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.57°C,2021.0,2028.0,"Temperature Rating: IBK commits to align its scope 1 + 2 portfolio temperature score by invested value within the SME and other long-term corporate loan portfolio from 3.2°C in 2021 to 2.57°C by 2028.(2)
+(2) The target covers 100% of fossil fuel corporate loans.",2024-01-18 01:00:00
+40010529,Industrial Bank of Korea (IBK),KR7024110009,024110,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.57°C,2021.0,2028.0,"Temperature Rating:
+IBK commits to align its scope 1 + 2 + 3 portfolio temperature score by invested value within the SME and other long-term corporate loan portfolio from 3.2°C in 2021 to 2.57°C by 2028.(2)
+(2) The target covers 100% of fossil fuel corporate loans.",2024-01-18 01:00:00
+40010529,Industrial Bank of Korea (IBK),KR7024110009,024110,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,67.4%,2021.0,2030.0,"SDA:
+IBK commits to reduce GHG emissions from the investments in REITs and real estate mutual fund within its listed equity and bonds portfolio 67.4% per square meter by 2030 from a 2021 base year.",2024-01-18 01:00:00
+40010529,Industrial Bank of Korea (IBK),KR7024110009,024110,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.57°C,2021.0,2028.0,"Temperature Rating:
+IBK commits to align its scope 1 + 2 portfolio temperature score by invested value within other sectors of its listed equity portfolio from 3.2°C in 2021 to 2.57°C by 2028.",2024-01-18 01:00:00
+40010529,Industrial Bank of Korea (IBK),KR7024110009,024110,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.57°C,2021.0,2028.0,"Temperature Rating:
+IBK commits to align its scope 1 + 2 + 3 portfolio temperature score by invested value within other sectors of its listed equity portfolio from 3.2°C in 2021 to 2.57°C by 2028.",2024-01-18 01:00:00
+40010529,Industrial Bank of Korea (IBK),KR7024110009,024110,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.41°C,2021.0,2028.0,"Temperature Rating:
+IBK commits to align its scope 1 + 2 portfolio temperature score by invested value within other sectors of its corporate bond portfolio from 2.94°C in 2021 to 2.41°C by 2028.",2024-01-18 01:00:00
+40010529,Industrial Bank of Korea (IBK),KR7024110009,024110,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.49°C,2021.0,2028.0,"Temperature Rating:
+IBK commits to align its scope 1 + 2 + 3 portfolio temperature score by invested value within other sectors of its corporate bond portfolio from 3.06°C in 2021 to 2.49°C by 2028.",2024-01-18 01:00:00
+40003969,"JB Financial Group Co., Ltd.",KR7175330000,175330,"Banks, Diverse Financials, Insurance",Other,Near-term,Absolute,1+2,42%,2020.0,2030.0,JB Financial Group commits to reduce absolute scope 1 and 2 GHG emissions 42% by 2030 from a 2020 base year.,2022-06-16 01:00:00
+40003969,"JB Financial Group Co., Ltd.",KR7175330000,175330,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,76%,2020.0,2030.0,SDA: JB Financial Group commits to reduce GHG emissions from its electricity generation project finance portfolio 76% per kWh by 2030 from a 2020 base year.,2022-06-16 01:00:00
+40003969,"JB Financial Group Co., Ltd.",KR7175330000,175330,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,70%,2020.0,2030.0,SDA: JB Financial Group commits to reduce GHG emissions from the commercial real estate sector within its corporate loan portfolio 70% per square meter by 2030 from a 2020 base year.,2022-06-16 01:00:00
+40003969,"JB Financial Group Co., Ltd.",KR7175330000,175330,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,,2020.0,2030.0,SDA: JB Financial Group commits to continue providing corporate loans in the power sector for only renewable electricity through 2030.,2022-06-16 01:00:00
+40003969,"JB Financial Group Co., Ltd.",KR7175330000,175330,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.58°C,2020.0,2026.0,TR: JB Financial Group commits to align its scope 1 + 2 portfolio temperature score by loan value within its SME and other long-term corporate loan portfolio from 3.17°C in 2020 to 2.58°C by 2026.,2022-06-16 01:00:00
+40003969,"JB Financial Group Co., Ltd.",KR7175330000,175330,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.82°C,2020.0,2026.0,TR: JB Financial Group commits to align its scope 1 + 2 + 3 portfolio temperature score by loan value within its SME and other long-term corporate loan portfolio from 3.19°C in 2020 to 2.82°C by 2026.,2022-06-16 01:00:00
+40003969,"JB Financial Group Co., Ltd.",KR7175330000,175330,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.72°C,2020.0,2026.0,TR: JB Financial Group commits to align its scope 1 + 2 portfolio temperature score by invested value within its common stock portfolio from 3.20°C in 2020 to 2.72°C by 2026.,2022-06-16 01:00:00
+40003969,"JB Financial Group Co., Ltd.",KR7175330000,175330,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.72°C,2020.0,2026.0,TR: JB Financial Group commits to align its scope 1 + 2 + 3 portfolio temperature score by invested value within its common stock portfolio from 3.20°C in 2020 to 2.72°C by 2026.,2022-06-16 01:00:00
+40003969,"JB Financial Group Co., Ltd.",KR7175330000,175330,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,1.80°C,2020.0,2026.0,TR: JB Financial Group commits to align its scope 1 + 2 portfolio temperature score by invested value within its corporate bond portfolio from 1.83°C in 2020 to 1.80°C by 2026.,2022-06-16 01:00:00
+40003969,"JB Financial Group Co., Ltd.",KR7175330000,175330,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.03°C,2020.0,2026.0,TR: JB Financial Group commits to align its scope 1 + 2 + 3 portfolio temperature score by invested value within its corporate bond portfolio from 2.51°C in 2020 to 2.03°C by 2026.,2022-06-16 01:00:00
+40003969,"JB Financial Group Co., Ltd.",KR7175330000,175330,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,70%,2020.0,2030.0,SDA: JB Financial Group commits to reduce GHG emissions from investments in REITs within its listed equity and bond portfolio 70% per square meter by 2030 from a 2020 base year.,2022-06-16 01:00:00
+40000426,JOOSUNG CORPORATION,KR7109070003,109070,Technology Hardware and Equipment,Other,Near-term,Absolute,1+2,50%,2018.0,2030.0,"CONBUZZ commits to reduce scope 1 and scope 2 GHG emissions 50% by 2030 from a 2018 base year, and to measure and reduce its scope 3 emissions",2023-05-18 01:00:00
+40003246,"KAON GROUP Co.,LTD.",KR7078890001,078890,Technology Hardware and Equipment,Other,Net-zero,Net-zero,1+2+3,,2022.0,2050.0,"KAON Group Co., Ltd. commits to reach net-zero greenhouse gas emissions across the value chain by FY2050.",2025-01-09 01:00:00
+40003246,"KAON GROUP Co.,LTD.",KR7078890001,078890,Technology Hardware and Equipment,Other,Near-term,Absolute,1+2,42%,2022.0,2030.0,"KAON Group Co., Ltd. commits to reduce absolute scope 1 and 2 emissions 42% by FY2030 from a FY2022 base year.",2025-01-09 01:00:00
+40003246,"KAON GROUP Co.,LTD.",KR7078890001,078890,Technology Hardware and Equipment,Other,Near-term,Absolute,3,25%,2022.0,2030.0,"KAON Group Co., Ltd. also commits to reduce absolute scope 3 GHG emissions 25% within the same timeframe.",2025-01-09 01:00:00
+40003246,"KAON GROUP Co.,LTD.",KR7078890001,078890,Technology Hardware and Equipment,Other,Long-term,Absolute,1+2+3,90%,2022.0,2050.0,"KAON Group Co., Ltd. commits to reduce absolute scope 1, 2 and 3 GHG emissions from purchased goods and services and use of sold products 90% by FY2050 from a FY2022 base year.",2025-01-09 01:00:00
+40010598,KB Financial Group,KR7105560007,105560,"Banks, Diverse Financials, Insurance",Other,Near-term,Absolute,1+2,42%,2020.0,2030.0,KB Financial Group commits to reduce absolute scope 1 and 2 GHG emissions 42% by 2030 from a 2020 base year.,2021-10-21 01:00:00
+40010598,KB Financial Group,KR7105560007,105560,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,49.4%,2019.0,2030.0,"SDA: KBFG commits to reduce its electricity generation
+project finance portfolio GHG emissions 49.4% per
+MWh by 2030 from a 2019 base year.",2021-10-21 01:00:00
+40010598,KB Financial Group,KR7105560007,105560,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,58.4%,2019.0,2030.0,"SDA: KB Financial Group (KBFG) commits to reduce its
+commercial real estate portfolio GHG emissions
+58.4% per square meter by 2030 from a 2019 base
+year.",2021-10-21 01:00:00
+40010598,KB Financial Group,KR7105560007,105560,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,49.3%,2019.0,2030.0,"SDA: KBFG commits to reduce GHG emissions from the power, iron and steel, cement, paper and pulp, aluminum sectors within its corporate instruments (equity, bonds, loans) portfolio, 49.3% per MWh produced, respectively for each sector by 2030 from a 2019 base year.",2021-10-21 01:00:00
+40010598,KB Financial Group,KR7105560007,105560,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,44.3%,2019.0,2030.0,"SDA: KBFG commits to reduce GHG emissions from the power, iron and steel, cement, paper and pulp, aluminum sectors within its corporate instruments (equity, bonds, loans) portfolio, 44.3% per ton of iron produced, respectively for each sector by 2030 from a 2019 base year.",2021-10-21 01:00:00
+40010598,KB Financial Group,KR7105560007,105560,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,21.3%,2019.0,2030.0,"SDA: KBFG commits to reduce GHG emissions from the power, iron and steel, cement, paper and pulp, aluminum sectors within its corporate instruments (equity, bonds, loans) portfolio, 21.3% per ton of cement produced, respectively for each sector by 2030 from a 2019 base year.",2021-10-21 01:00:00
+40010598,KB Financial Group,KR7105560007,105560,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,41.5%,2019.0,2030.0,"SDA: KBFG commits to reduce GHG emissions from the power, iron and steel, cement, paper and pulp, aluminum sectors within its corporate instruments (equity, bonds, loans) portfolio, 41.5% per ton of paper and pulp produced, respectively for each sector by 2030 from a 2019 base year.",2021-10-21 01:00:00
+40010598,KB Financial Group,KR7105560007,105560,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,30.9%,2019.0,2030.0,"SDA: KBFG commits to reduce GHG emissions from the power, iron and steel, cement, paper and pulp, aluminum sectors within its corporate instruments (equity, bonds, loans) portfolio, 30.9% per ton of aluminum produced, respectively for each sector by 2030 from a 2019 base year.",2021-10-21 01:00:00
+40010598,KB Financial Group,KR7105560007,105560,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.74°C,2019.0,2025.0,TR (covering sectors not covered by SDA pathways): Corporate loan: KBFG commits to align its scope 1 + 2 portfolio temperature score within corporate loans from 3.13°C in 2019 to 2.74°C by 2025.,2021-10-21 01:00:00
+40010598,KB Financial Group,KR7105560007,105560,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.82°C,2019.0,2025.0,TR (covering sectors not covered by SDA pathways): Corporate loan: KBFG commits to align its scope 1 + 2 + 3 portfolio temperature score within corporate loans from 3.15°C in 2019 to 2.82°C by 2025.,2021-10-21 01:00:00
+40010598,KB Financial Group,KR7105560007,105560,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.77°C,2019.0,2025.0,TR (covering sectors not covered by SDA pathways): Listed equity: KBFG commits to align its scope 1 + 2 portfolio temperature score within listed equity from 3.18°C in 2019 to 2.77°C by 2025.,2021-10-21 01:00:00
+40010598,KB Financial Group,KR7105560007,105560,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.84°C,2019.0,2025.0,TR (covering sectors not covered by SDA pathways): Listed equity: KBFG commits to align its scope 1 + 2 + 3 portfolio temperature score within listed equity from 3.18°C in 2019 to 2.84°C by 2025.,2021-10-21 01:00:00
+40010598,KB Financial Group,KR7105560007,105560,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.71°C,2019.0,2025.0,TR (covering sectors not covered by SDA pathways): Corporate bonds: KBFG commits to align its scope 1 + 2 portfolio temperature score within corporate bonds from 3.09°C in 2019 to 2.71°C by 2025.,2021-10-21 01:00:00
+40010598,KB Financial Group,KR7105560007,105560,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.78°C,2019.0,2025.0,TR (covering sectors not covered by SDA pathways): Corporate bonds: KBFG commits to align its scope 1 + 2 + 3 portfolio temperature score within corporate bonds from 3.09°C in 2019 to 2.78°C by 2025.,2021-10-21 01:00:00
+40027739,Kia,KR7000270009,000270,Automobiles and Components,Validated Targets,,,,,,,,2025-08-07 01:00:00
+40027739,Kia,KR7000270009,000270,Automobiles and Components,Other,Near-term,Absolute,3,63%,2024.0,2035.0,Kia commits to reduce absolute well-to-wheel scope 3 GHG emissions from use of sold Light duty vehicles and Buses 63.0% by 2035 from a 2024 base year.,2025-12-04 01:00:00
+40027739,Kia,KR7000270009,000270,Automobiles and Components,Other,Near-term,Absolute,1+2,63%,2024.0,2035.0,Kia commits to reduce absolute scope 1 and 2 GHG emissions 63.0% by 2035 from a 2024 base year.,2025-12-04 01:00:00
+40027739,Kia,KR7000270009,000270,Automobiles and Components,Other,Near-term,ICE Phaseout,3,,2024.0,2040.0,Kia commits to work toward the phase out of new internal combustion engine vehicles by 2035 in leading markets and by 2040 globally.,2025-12-04 01:00:00
+40017143,KISWIRE,KR7002240000,002240,Automobiles and Components,Validated Targets,,,,,,,,2024-11-14 01:00:00
+40017143,KISWIRE,KR7002240000,002240,Automobiles and Components,Other,Near-term,Absolute,1+2,50.4%,2018.0,2030.0,KISWIRE commits to reduce absolute scope 1 and 2 GHG emissions 50.4% by 2030 from a 2018 base year.,2025-10-23 01:00:00
+40017143,KISWIRE,KR7002240000,002240,Automobiles and Components,Other,Near-term,Absolute,3,25%,2024.0,2030.0,KISWIRE commits to reduce absolute scope 3 GHG emissions from purchased goods and services 25.0% by 2030 from a 2024 base year.,2025-10-23 01:00:00
+40007544,"Kolon Industries, INC.",KR7120110002,120110,Chemicals,Validated Targets,,,,,,,,2022-01-13 01:00:00
+40007544,"Kolon Industries, INC.",KR7120110002,120110,Chemicals,Other,Net-zero,Net-zero,1+2+3,,2022.0,2050.0,"KOLON INDUSTRIES, INC. commits to reach net-zero greenhouse gas emissions across the value chain by 2050.",2025-01-09 01:00:00
+40007544,"Kolon Industries, INC.",KR7120110002,120110,Chemicals,Other,Near-term,Absolute,1+2,54.6%,2022.0,2033.0,"KOLON INDUSTRIES, INC. commits to reduce absolute scope 1 and 2 GHG emissions 54.6% by 2033 from a 2022 base year.",2025-01-09 01:00:00
+40007544,"Kolon Industries, INC.",KR7120110002,120110,Chemicals,Other,Near-term,Absolute,3,32.5%,2022.0,2033.0,"KOLON INDUSTRIES, INC. also commits to reduce absolute scope 3 GHG emissions 32.5% within the same timeframe. ",2025-01-09 01:00:00
+40007544,"Kolon Industries, INC.",KR7120110002,120110,Chemicals,Other,Long-term,Absolute,1+2+3,90%,2022.0,2050.0,"KOLON INDUSTRIES, INC. commits to reduce absolute scope 1, 2 and 3 GHG emissions 90% by 2050 from a 2022 base year.",2025-01-09 01:00:00
+40007544,"Kolon Industries, INC.",KR7120110002,120110,Chemicals,Validated Targets,,,,,,,,2022-01-13 01:00:00
+40029442,Korea Circuit,KR7007810005,007810,Semiconductors and Semiconductors Equipment,Active,,,,,,,,2025-10-09 01:00:00
+40015964,KT&G Corporation,KR7033780008,033780,Tobacco,Validated Targets,,,,,,,,2022-02-22 01:00:00
+40015964,KT&G Corporation,KR7033780008,033780,Tobacco,Other,Net-zero,Net-zero,1+2+3,,2020.0,2045.0,"KT&G commits to reach net-zero greenhouse gas emissions across the value chain by FY2045.
+",2024-12-12 01:00:00
+40015964,KT&G Corporation,KR7033780008,033780,Tobacco,Other,Near-term,Absolute,1+2,42%,2020.0,2030.0,KT&G commits to reduce absolute scope 1 and 2 GHG emissions 42% by FY2030 from a FY2020 base year.,2024-12-12 01:00:00
+40015964,KT&G Corporation,KR7033780008,033780,Tobacco,Other,Near-term,Absolute,3,25%,2022.0,2030.0,"KT&G commits to reduce absolute scope 3 GHG emissions from purchased goods and services, fuel and energy related activities and use of sold products 25% by FY2030 from a FY2022 base year.",2024-12-12 01:00:00
+40015964,KT&G Corporation,KR7033780008,033780,Tobacco,Other,Long-term,Absolute,1+2,90%,2020.0,2045.0,KT&G commits to reduce absolute scope 1 and 2 GHG emissions 90% by FY2045 from a FY2020 base year.,2024-12-12 01:00:00
+40015964,KT&G Corporation,KR7033780008,033780,Tobacco,Other,Long-term,Absolute,3,90%,2022.0,2045.0,KT&G commits to reduce absolute scope 3 GHG emissions 90% by FY2045 from a FY2022 base year.,2024-12-12 01:00:00
+40015964,KT&G Corporation,KR7033780008,033780,Tobacco,Validated Targets,,,,,,,,2022-02-22 01:00:00
+40015479,"Kumho Tire Co., Inc.",KR7073240004,073240,Tires,Validated Targets,,,,,,,,2022-07-07 01:00:00
+40015479,"Kumho Tire Co., Inc.",KR7073240004,073240,Tires,Other,Net-zero,Net-zero,1+2+3,,2022.0,2045.0,"Kumho Tire Co., Inc. commits to reach net-zero greenhouse gas emissions across the value chain by 2045.",2025-07-24 01:00:00
+40015479,"Kumho Tire Co., Inc.",KR7073240004,073240,Tires,Other,Near-term,Absolute,1+2,42%,2022.0,2030.0,"Kumho Tire Co., Inc. commits to reduce absolute scope 1 and 2 GHG emissions 42% by 2030 from a 2022 base year.*
+*The target boundary includes land-related emissions and removals from bioenergy feedstocks.",2025-07-24 01:00:00
+40015479,"Kumho Tire Co., Inc.",KR7073240004,073240,Tires,Other,Near-term,Absolute,3,25%,2022.0,2030.0,"Kumho Tire Co., Inc. also commits to reduce absolute scope 3 GHG emissions 25% within the same timeframe.",2025-07-24 01:00:00
+40015479,"Kumho Tire Co., Inc.",KR7073240004,073240,Tires,Other,Long-term,Absolute,1+2+3,90%,2022.0,2045.0,"Kumho Tire Co., Inc. commits to reduce absolute scope 1, 2 and 3 GHG emissions 90% by 2045 from a 2022 base year.*
+*The target boundary includes land-related emissions and removals from bioenergy feedstocks.",2025-07-24 01:00:00
+40015479,"Kumho Tire Co., Inc.",KR7073240004,073240,Tires,Validated Targets,,,,,,,,2022-07-07 01:00:00
+40008240,LG Electronics Inc.,KR7066570003,066570,"Consumer Durables, Household and Personal Products",Validated Targets,,,,,,,,2021-07-29 01:00:00
+40008240,LG Electronics Inc.,KR7066570003,066570,"Consumer Durables, Household and Personal Products",Other,Near-term,Absolute,1+2,54.6%,2017.0,2030.0,"LG Electronics Inc. commits to reduce absolute scope 1 and scope 2 GHG
+emissions 54.6% by 2030 from a 2017 base year.",2023-06-15 01:00:00
+40008240,LG Electronics Inc.,KR7066570003,066570,"Consumer Durables, Household and Personal Products",Other,Near-term,Intensity,3,20%,2020.0,2030.0,LG Electronics Inc. also commits to reduce scope 3 GHG emissions from use of sold products 20% per functional unit sold by 2030 from a 2020 base year.,2023-06-15 01:00:00
+40009134,LG Innotek,KR7011070000,011070,Technology Hardware and Equipment,Removed,,,,,,,,2022-06-23 01:00:00
+40009134,LG Innotek,KR7011070000,011070,Technology Hardware and Equipment,Removed,,,,,,,,2022-06-23 01:00:00
+40007869,LG Uplus,KR7032640005,032640,Telecommunication Services,Validated Targets,,,,,,,,2023-09-28 01:00:00
+40007869,LG Uplus,KR7032640005,032640,Telecommunication Services,Other,Near-term,Absolute,1+2,54.6%,2022.0,2033.0,LG Uplus Corp. commits to reduce absolute scope 1 and 2 GHG emissions 54.6% by 2033 from a 2022 base year.,2025-07-10 01:00:00
+40007869,LG Uplus,KR7032640005,032640,Telecommunication Services,Other,Near-term,Absolute,3,32.5%,2023.0,2033.0,LG Uplus Corp. commits to reduce absolute scope 3 GHG emissions 32.5% by 2033 from a 2023 base year.,2025-07-10 01:00:00
+40003158,"LOTTE CHILSUNG BEVERAGE CO., LTD.",KR7005300009,005300,Food and Beverage Processing,Validated Targets,,,,,,,,2023-07-27 01:00:00
+40003158,"LOTTE CHILSUNG BEVERAGE CO., LTD.",KR7005300009,005300,Food and Beverage Processing,Other,Net-zero,Net-zero,1+2+3,,2018.0,2050.0,"LOTTE CHILSUNG BEVERAGE CO., LTD. commits to reach net-zero greenhouse gas emissions across the value chain by 2050.
+",2024-12-19 01:00:00
+40003158,"LOTTE CHILSUNG BEVERAGE CO., LTD.",KR7005300009,005300,Food and Beverage Processing,Other,Near-term,Absolute,1+2,50.4%,2018.0,2030.0,"LOTTE CHILSUNG BEVERAGE CO., LTD. commits to reduce absolute scope 1 and 2 GHG emissions 50.4% by 2030 from a 2018 base year.",2024-12-19 01:00:00
+40003158,"LOTTE CHILSUNG BEVERAGE CO., LTD.",KR7005300009,005300,Food and Beverage Processing,Other,Near-term,Absolute,3,30%,2022.0,2032.0,"LOTTE CHILSUNG BEVERAGE CO., LTD. commits to reduce absolute scope 3 GHG emissions 30.0% by 2032 from a 2022 base year.",2024-12-19 01:00:00
+40003158,"LOTTE CHILSUNG BEVERAGE CO., LTD.",KR7005300009,005300,Food and Beverage Processing,Other,Near-term,Absolute,3,36.4%,2022.0,2032.0,"FLAG: LOTTE CHILSUNG BEVERAGE CO., LTD. commits to reduce absolute scope 3 FLAG GHG emissions 36.4% by 2032 from a 2022 base year.*
+*The target includes FLAG emissions and removals.",2024-12-19 01:00:00
+40003158,"LOTTE CHILSUNG BEVERAGE CO., LTD.",KR7005300009,005300,Food and Beverage Processing,Other,Near-term,No-deforestation,1+2+3,,2022.0,2025.0,"LOTTE CHILSUNG BEVERAGE CO., LTD. also commits to no deforestation across its primary deforestation-linked commodities, with a target date of 31 December 2025.",2024-12-19 01:00:00
+40003158,"LOTTE CHILSUNG BEVERAGE CO., LTD.",KR7005300009,005300,Food and Beverage Processing,Other,Long-term,Absolute,1+2,100%,2018.0,2040.0,"LOTTE CHILSUNG BEVERAGE CO., LTD. commits to reduce absolute scope 1 and 2 GHG emissions 100% by 2040 from a 2018 base year.",2024-12-19 01:00:00
+40003158,"LOTTE CHILSUNG BEVERAGE CO., LTD.",KR7005300009,005300,Food and Beverage Processing,Other,Long-term,Absolute,3,90%,2022.0,2050.0,"LOTTE CHILSUNG BEVERAGE CO., LTD. commits to reduce absolute scope 3 GHG emissions 90.0% by 2050 from a 2022 base year.",2024-12-19 01:00:00
+40003158,"LOTTE CHILSUNG BEVERAGE CO., LTD.",KR7005300009,005300,Food and Beverage Processing,Other,Long-term,Absolute,3,72%,2022.0,2050.0,"FLAG: LOTTE CHILSUNG BEVERAGE CO., LTD. commits to reduce absolute scope 3 FLAG GHG emissions 72.0% by 2050 from a 2022 base year.*
+*The target includes FLAG emissions and removals.",2024-12-19 01:00:00
+40003158,"LOTTE CHILSUNG BEVERAGE CO., LTD.",KR7005300009,005300,Food and Beverage Processing,Validated Targets,,,,,,,,2023-07-27 01:00:00
+40003671,"LOTTE SHOPPING Co., Ltd.",KR7023530009,023530,Retailing,Removed,,,,,,,,2023-03-30 01:00:00
+40003671,"LOTTE SHOPPING Co., Ltd.",KR7023530009,023530,Retailing,Other,Near-term,Absolute,1+2,46.2%,2021.0,2031.0,Lotte Shopping commits to reduce absolute scope 1 and 2 GHG emissions 46.2% by FY2031 from a FY2021 base year.,2025-04-17 01:00:00
+40003671,"LOTTE SHOPPING Co., Ltd.",KR7023530009,023530,Retailing,Other,Near-term,Absolute,3,46.2%,2021.0,2031.0,Lotte Shopping also commits to reduce absolute scope 3 GHG emissions 46.2% within the same timeframe.,2025-04-17 01:00:00
+40003671,"LOTTE SHOPPING Co., Ltd.",KR7023530009,023530,Retailing,Validated Targets,,,,,,,,2023-03-30 01:00:00
+40021725,Lunit,KR7328130000,328130,Healthcare Equipment and Supplies,Validated Targets,,,,,,,,2025-04-03 01:00:00
+40004039,Mirae Asset Securities,KR7006800007,006800,"Banks, Diverse Financials, Insurance",Validated Targets,,,,,,,,2021-06-03 01:00:00
+40004039,Mirae Asset Securities,KR7006800007,006800,"Banks, Diverse Financials, Insurance",Other,Near-term,Absolute,1+2,42%,2022.0,2030.0,Mirae Asset Securities commits to reduce absolute scope 1 and 2 GHG emissions 42% by 2030 from a 2022 base year.,2023-11-23 01:00:00
+40004039,Mirae Asset Securities,KR7006800007,006800,"Banks, Diverse Financials, Insurance",Other,Near-term,Renewable electricity,2,100%,2022.0,2025.0,Mirae Asset Securities commits to increase active annual sourcing of renewable electricity from 0% in 2022 to 100% by 2025.,2023-11-23 01:00:00
+40004039,Mirae Asset Securities,KR7006800007,006800,"Banks, Diverse Financials, Insurance",Other,Near-term,Renewable electricity,2,100%,2022.0,2030.0,Mirae Asset Securities commits to continue active annual sourcing of 100% renewable electricity through 2030.,2023-11-23 01:00:00
+40004039,Mirae Asset Securities,KR7006800007,006800,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,71%,2022.0,2030.0,"SDA:
+Mirae Asset Securities commits to reduce its electricity generation project finance portfolio GHG emissions 71.0% per MWh by 2030 from a 2022 base year.",2023-11-23 01:00:00
+40004039,Mirae Asset Securities,KR7006800007,006800,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,64.5%,2022.0,2030.0,"SDA:
+Mirae Asset Securities commits to reduce its real estate loan portfolio GHG emissions 64.5% per square meter by 2030 from a 2022 base year.",2023-11-23 01:00:00
+40004039,Mirae Asset Securities,KR7006800007,006800,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.73°C,2022.0,2027.0,"Temperature Rating:
+Mirae Asset Securities commits to align its scope 1 + 2 portfolio temperature score by invested value within the SME and other long-term corporate loan portfolio from 3.2°C in 2022 to 2.73°C by 2027.",2023-11-23 01:00:00
+40004039,Mirae Asset Securities,KR7006800007,006800,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.8°C,2022.0,2027.0,"Temperature Rating:
+Mirae Asset Securities commits to align their scope 1 + 2 + 3 portfolio temperature score by invested value within the SME and other long-term corporate loan portfolio from 3.2°C in 2022 to 2.80°C by 2027.",2023-11-23 01:00:00
+40004039,Mirae Asset Securities,KR7006800007,006800,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,19.9%,2022.0,2030.0,"SDA:
+Mirae Asset Securities commits to reduce GHG emissions from the cement sector within its listed equity portfolio 19.9% per ton of cement by 2030 from a 2022 base year.",2023-11-23 01:00:00
+40004039,Mirae Asset Securities,KR7006800007,006800,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.73°C,2022.0,2027.0,"Temperature Rating:
+Mirae Asset Securities commits to align its scope 1 + 2 portfolio temperature score by invested value within other sectors of its listed equity portfolio from 3.2°C in 2022 to 2.73°C by 2027.",2023-11-23 01:00:00
+40004039,Mirae Asset Securities,KR7006800007,006800,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.80°C,2022.0,2027.0,"Temperature Rating:
+Mirae Asset Securities commits to align their scope 1 + 2 + 3 portfolio temperature score by invested value within other sectors of its listed equity portfolio from 3.2°C in 2022 to 2.80°C by 2027.",2023-11-23 01:00:00
+40004039,Mirae Asset Securities,KR7006800007,006800,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.73°C,2022.0,2027.0,"Temperature Rating:
+Mirae Asset Securities commits to align its scope 1 + 2 portfolio temperature score by invested value within its corporate bonds portfolio from 3.2°C in 2022 to 2.73°C by 2027.",2023-11-23 01:00:00
+40004039,Mirae Asset Securities,KR7006800007,006800,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.80°C,2022.0,2027.0,"Temperature Rating:
+Mirae Asset Securities commits to align their scope 1 + 2 + 3 portfolio temperature score by invested value within its corporate bonds portfolio from 3.2°C in 2022 to 2.80°C by 2027.",2023-11-23 01:00:00
+40004039,Mirae Asset Securities,KR7006800007,006800,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.73°C,2022.0,2027.0,"Temperature Rating:
+Mirae Asset Securities commits to align its scope 1 + 2 portfolio temperature score by invested value within its private equity portfolio from 3.2°C in 2022 to 2.73°C by 2027.",2023-11-23 01:00:00
+40004039,Mirae Asset Securities,KR7006800007,006800,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.80°C,2022.0,2027.0,Temperature Rating: Mirae Asset Securities commits to align their scope 1 + 2 + 3 portfolio temperature score by invested value within its private equity portfolio from 3.2°C in 2022 to 2.80°C by 2027.,2023-11-23 01:00:00
+40006172,NEXEN TIRE CORPORATION,KR7002350007,002350,Tires,Validated Targets,,,,,,,,2024-04-11 01:00:00
+40006172,NEXEN TIRE CORPORATION,KR7002350007,002350,Tires,Other,Near-term,Absolute,1+2,58.8%,2023.0,2034.0,NEXEN TIRE CORPORATION commits to reduce absolute scope 1 and 2 GHG emissions 58.8% by FY2034 from a FY2023 base year.,2025-08-21 01:00:00
+40006172,NEXEN TIRE CORPORATION,KR7002350007,002350,Tires,Other,Near-term,Absolute,3,35%,2023.0,2034.0,NEXEN TIRE CORPORATION commits to reduce absolute scope 3 GHG emissions from purchased goods and services and fuel- and energy-related activities 35% by FY2034 from a FY2023 base year.,2025-08-21 01:00:00
+40002347,POSCO E&C,KR7025100009,025100,Construction and Engineering,Validated Targets,,,,,,,,2023-03-30 01:00:00
+40002347,POSCO E&C,KR7025100009,025100,Construction and Engineering,Other,Near-term,Absolute,1+2,42%,2022.0,2030.0,POSCO E&C commits to reduce absolute scope 1 and 2 GHG emissions 42% by 2030 from a 2022 base year.,2024-02-15 01:00:00
+40002347,POSCO E&C,KR7025100009,025100,Construction and Engineering,Other,Near-term,Absolute,3,25%,2022.0,2030.0,"POSCO E&C also commits to reduce absolute scope 3 GHG emissions from purchased goods and services, upstream transportation and distribution, employee commuting, use of sold products and investments 25% within the same timeframe.",2024-02-15 01:00:00
+40006161,Shinhan Financial Group,KR7055550008,055550,"Banks, Diverse Financials, Insurance",Other,Near-term,Absolute,1+2,42%,2020.0,2030.0,"Shinhan Financial Group commits to reduce absolute scope 1 and 2 GHG
+emissions 42% by 2030 from a 2020 base year.",2022-11-24 01:00:00
+40006161,Shinhan Financial Group,KR7055550008,055550,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,76%,2020.0,2030.0,"SDA:
+SFG commits to reduce its electricity generation
+project finance portfolio GHG emissions 76% per
+kWh by 2030 from a 2020 base year.",2022-11-24 01:00:00
+40006161,Shinhan Financial Group,KR7055550008,055550,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,52%,2020.0,2030.0,"SDA:
+SFG commits to reduce GHG emissions from the
+commercial real estate sector within its corporate
+loan portfolio 52% per square meter by 2030
+from a 2020 base year",2022-11-24 01:00:00
+40006161,Shinhan Financial Group,KR7055550008,055550,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.80°C,2020.0,2025.0,"TR:
+SFG commits to align its scope 1 + 2 portfolio
+temperature score by loan value within its other
+long-term corporate loan portfolio from 3.15°C in
+2020 to 2.8°C by 2025.",2022-11-24 01:00:00
+40006161,Shinhan Financial Group,KR7055550008,055550,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.86°C,2020.0,2025.0,"TR:
+SFG commits to align its scope 1 + 2 + 3
+portfolio temperature score by loan value within
+its other long-term corporate loan portfolio from
+3.15°C in 2020 to 2.86°C by 2025.",2022-11-24 01:00:00
+40006161,Shinhan Financial Group,KR7055550008,055550,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,76%,2020.0,2030.0,"SDA:
+SFG commits to reduce GHG emissions from the electricity generation sector within its corporate loan, listed equity, and corporate bond portfolios 76% per kWh by 2030 from a 2020 base year.",2022-11-24 01:00:00
+40006161,Shinhan Financial Group,KR7055550008,055550,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,43%,2020.0,2030.0,"SDA:
+SFG commits to reduce GHG emissions from the iron and steel sector within its corporate loan, listed equity, and corporate bond portfolio 43% per ton of iron/steel by 2030 from a 2020 base year.",2022-11-24 01:00:00
+40006161,Shinhan Financial Group,KR7055550008,055550,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,24%,2020.0,2030.0,"SDA:
+SFG commits to reduce GHG emissions from the cement sector within its corporate loan, listed equity, and corporate bond portfolio 24% per ton of cement by 2030 from a 2020 base year.",2022-11-24 01:00:00
+40006161,Shinhan Financial Group,KR7055550008,055550,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,17%,2020.0,2030.0,"SDA:
+SFG commits to reduce GHG emissions from the aluminum sector within its corporate loan, listed equity, and corporate bond portfolio 17% per ton of aluminum by 2030 from a 2020 base year.",2022-11-24 01:00:00
+40006161,Shinhan Financial Group,KR7055550008,055550,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,33%,2020.0,2030.0,"SDA:
+SFG commits to reduce GHG emissions from the paper and pulp sector within its corporate loan, listed equity, and corporate bond portfolio 33% per ton of paper and pulp by 2030 from a 2020 base year.",2022-11-24 01:00:00
+40006161,Shinhan Financial Group,KR7055550008,055550,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,34%,2020.0,2030.0,"SDA:
+SFG commits to reduce GHG emissions from the transportation sector (passenger) within its corporate loan, listed equity, and corporate bond portfolio 34% per passenger km by 2030 from a 2020 base year.",2022-11-24 01:00:00
+40006161,Shinhan Financial Group,KR7055550008,055550,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,37%,2020.0,2030.0,"SDA:
+SFG commits to reduce GHG emissions from the transportation sector (freight) within its corporate loan, listed equity, and corporate bond portfolio 37% per ton km by 2030 from a 2020 base year.",2022-11-24 01:00:00
+40006161,Shinhan Financial Group,KR7055550008,055550,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.79°C,2020.0,2025.0,"TR:
+SFG commits to align its scope 1 + 2 portfolio temperature score by invested value within other sectors of its listed equity portfolio from 3.13°C in 2020 to 2.79°C by 2025.",2022-11-24 01:00:00
+40006161,Shinhan Financial Group,KR7055550008,055550,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.85°C,2020.0,2025.0,"TR:
+SFG commits to align its scope 1 + 2 + 3 portfolio temperature score by invested value within other sectors of its listed equity portfolio from 3.13°C in 2020 to 2.85°C by 2025.",2022-11-24 01:00:00
+40006161,Shinhan Financial Group,KR7055550008,055550,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.77°C,2020.0,2025.0,"TR:
+SFG commits to align its scope 1 + 2 portfolio temperature score by invested value within other sectors of its corporate bond portfolio from 3.11°C in 2020 to 2.77C by 2025.",2022-11-24 01:00:00
+40006161,Shinhan Financial Group,KR7055550008,055550,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.83°C,2020.0,2025.0,"TR:
+SFG commits to align its scope 1 + 2 + 3 portfolio temperature score by invested value within other sectors of its corporate bond portfolio from 3.11°C in 2020 to 2.83C by 2025",2022-11-24 01:00:00
+40010163,Shinwon Corporation,KR7009270000,009270,"Textiles, Apparel, Footwear and Luxury Goods",Validated Targets,,,,,,,,2022-10-13 01:00:00
+40010163,Shinwon Corporation,KR7009270000,009270,"Textiles, Apparel, Footwear and Luxury Goods",Other,Net-zero,Net-zero,1+2+3,,2022.0,2050.0,Shinwon Corporation commits to reach net-zero greenhouse gas emissions across the value chain by 2050.,2024-12-19 01:00:00
+40010163,Shinwon Corporation,KR7009270000,009270,"Textiles, Apparel, Footwear and Luxury Goods",Other,Near-term,Absolute,1+2,42%,2022.0,2030.0,Shinwon Corporation commits to reduce absolute scope 1 and 2 GHG emissions 42% by 2030 from a 2022 base year.* *The target boundary includes land-related emissions and removals from bioenergy feedstocks. ,2024-12-19 01:00:00
+40010163,Shinwon Corporation,KR7009270000,009270,"Textiles, Apparel, Footwear and Luxury Goods",Other,Near-term,Absolute,3,42%,2022.0,2030.0,Shinwon Corporation also commits to reduce absolute scope 3 GHG emissions 42% within the same timeframe.* *The target boundary includes land-related emissions and removals from bioenergy feedstocks.                                                                     ,2024-12-19 01:00:00
+40010163,Shinwon Corporation,KR7009270000,009270,"Textiles, Apparel, Footwear and Luxury Goods",Other,Long-term,Absolute,1+2,100%,2022.0,2050.0,Shinwon Corporation commits to reduce absolute scope 1 and 2 GHG emissions 100% by 2050 from a 2022 base year.* *The target boundary includes land-related emissions and removals from bioenergy feedstocks.,2024-12-19 01:00:00
+40010163,Shinwon Corporation,KR7009270000,009270,"Textiles, Apparel, Footwear and Luxury Goods",Other,Long-term,Absolute,3,90%,2022.0,2050.0,Shinwon Corporation also commits to reduce absolute scope 3 GHG emissions 90% within the same timeframe.* *The target boundary includes land-related emissions and removals from bioenergy feedstocks.,2024-12-19 01:00:00
+40010163,Shinwon Corporation,KR7009270000,009270,"Textiles, Apparel, Footwear and Luxury Goods",Validated Targets,,,,,,,,2022-10-13 01:00:00
+40014978,"SK CHEMICALS CO.,LTD.",KR7285130001,285130,Chemicals,Removed,,,,,,,,2023-02-16 01:00:00
+40014978,"SK CHEMICALS CO.,LTD.",KR7285130001,285130,Chemicals,Other,Near-term,Absolute,1+2,50.4%,2021.0,2032.0,SK Chemicals commits to reduce absolute scope 1 and 2 GHG emissions 50.4% by 2032 from a 2021 base year.* *The target boundary includes land-related emissions and removals from bioenergy feedstocks.,2023-12-07 01:00:00
+40014978,"SK CHEMICALS CO.,LTD.",KR7285130001,285130,Chemicals,Other,Near-term,Absolute,3,30%,2021.0,2032.0,"SK Chemicals also commits to reduce absolute scope 3 GHG emissions from purchased goods and services, waste generated in operations, processing of sold products, and end of life treatment of sold products 30.0% within the same timeframe.",2023-12-07 01:00:00
+40014978,"SK CHEMICALS CO.,LTD.",KR7285130001,285130,Chemicals,Validated Targets,,,,,,,,2023-02-16 01:00:00
+40007017,SK ecoplant,KR7003340007,003340,Construction and Engineering,Other,Near-term,Absolute,1+2,42.0%,2021.0,2030.0,SK ecoplant commits to reduce absolute scope 1 and scope 2 GHG emissions 42.0% by FY2030 from a FY2021 base year.,2023-02-09 01:00:00
+40007017,SK ecoplant,KR7003340007,003340,Construction and Engineering,Other,Near-term,Absolute,3,25%,2021.0,2030.0,"SK ecoplant also commits to reduce absolute scope 3 GHG emissions from purchased goods and services, businesses travel, employee commuting, use of sold products, and investments 25% within the same timeframe.",2023-02-09 01:00:00
+40007699,SK Inc.,KR7034730002,034730,Software and Services,Removed,,,,,,,,2022-09-29 01:00:00
+40012313,"SK Networks Co., Ltd.",KR7001740000,001740,"Trading Companies and Distributors, and Commercial Services and Supplies",Validated Targets,,,,,,,,2022-09-01 01:00:00
+40012313,"SK Networks Co., Ltd.",KR7001740000,001740,"Trading Companies and Distributors, and Commercial Services and Supplies",Other,Net-zero,Net-zero,1+2+3,,2021.0,2050.0,"SK Networks Co., Ltd. commits to reach net-zero GHG emissions across the value chain by 2050 from a 2021 base year.",2023-09-21 01:00:00
+40012313,"SK Networks Co., Ltd.",KR7001740000,001740,"Trading Companies and Distributors, and Commercial Services and Supplies",Other,Near-term,Absolute,1+2,46.2%,2021.0,2031.0,"SK Networks Co., Ltd. commits to reduce absolute scope 1and 2 GHG emissions 46.2% by 2031 from a 2021 base year.",2023-09-21 01:00:00
+40012313,"SK Networks Co., Ltd.",KR7001740000,001740,"Trading Companies and Distributors, and Commercial Services and Supplies",Other,Near-term,Absolute,3,27.5%,2021.0,2031.0,"SK Networks Co., Ltd. also commits to reduce absolute scope 3 GHG emissions 27.5% within the same timeframe.",2023-09-21 01:00:00
+40012313,"SK Networks Co., Ltd.",KR7001740000,001740,"Trading Companies and Distributors, and Commercial Services and Supplies",Other,Long-term,Absolute,1+2,95%,2021.0,2040.0,"SK Networks Co., Ltd. commits to reduce absolute scope 1 and 2 GHG emissions 95% by 2040 from a 2021 base year.",2023-09-21 01:00:00
+40012313,"SK Networks Co., Ltd.",KR7001740000,001740,"Trading Companies and Distributors, and Commercial Services and Supplies",Other,Long-term,Absolute,3,90%,2021.0,2050.0,"SK Networks Co., Ltd. also commits to reduce absolute scope 3 GHG emissions 90% by 2050 from a 2021 base year.",2023-09-21 01:00:00
+40012313,"SK Networks Co., Ltd.",KR7001740000,001740,"Trading Companies and Distributors, and Commercial Services and Supplies",Validated Targets,,,,,,,,2022-09-01 01:00:00
+40006670,"SK Securities, Co., Ltd",KR7001510007,001510,"Banks, Diverse Financials, Insurance",Other,Near-term,Absolute,1+2,42%,2021.0,2030.0,"SK Securities commits to reduce absolute scope 1 and 2 GHG emissions
+42% by 2030 from a 2021 base year.",2022-11-24 01:00:00
+40006670,"SK Securities, Co., Ltd",KR7001510007,001510,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.56°C,2021.0,2027.0,"TR:
+SK Securities commits to align its scope 1 + 2 portfolio temperature score by investment value within listed equity from 2.94°C in 2021 to 2.56°C by 2027.",2022-11-24 01:00:00
+40006670,"SK Securities, Co., Ltd",KR7001510007,001510,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.78°C,2021.0,2027.0,"TR:
+SK Securities commits to align its scope 1 + 2 + 3 portfolio temperature score by investment value within listed equity from 3.14°C in 2021 to 2.78°C by 2027.",2022-11-24 01:00:00
+40006670,"SK Securities, Co., Ltd",KR7001510007,001510,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.36°C,2021.0,2027.0,"TR:
+SK Securities commits to align its scope 1 + 2 portfolio temperature score by investment value within exchange traded funds from 2.64°C in 2021 to 2.36°C by 2027.",2022-11-24 01:00:00
+40006670,"SK Securities, Co., Ltd",KR7001510007,001510,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.62°C,2021.0,2027.0,"TR:
+SK Securities commits to align its scope 1 + 2 + 3 portfolio temperature score by investment value within exchange traded funds from 2.90°C in 2021 to 2.62°C by 2027.",2022-11-24 01:00:00
+40006670,"SK Securities, Co., Ltd",KR7001510007,001510,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,73%,2021.0,2030.0,"SDA:
+SK Securities commits to reduce GHG emissions from the power sector within its corporate bonds portfolio 73% per MWh by 2030 from a 2021 base year.",2022-11-24 01:00:00
+40006670,"SK Securities, Co., Ltd",KR7001510007,001510,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.74°C,2021.0,2027.0,"TR:
+SK Securities commits to align its scope 1 + 2 portfolio temperature score by investment value within other sectors of corporate bonds from 3.20°C in 2021 to 2.74°C by 2027.",2022-11-24 01:00:00
+40006670,"SK Securities, Co., Ltd",KR7001510007,001510,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.82°C,2021.0,2027.0,"TR:
+SK Securities commits to align its scope 1 + 2 + 3 portfolio temperature score by investment value within corporate bonds from 3.20°C in 2021 to 2.82°C by 2027.",2022-11-24 01:00:00
+40006670,"SK Securities, Co., Ltd",KR7001510007,001510,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,67%,2021.0,2030.0,"SDA:
+SK Securities commits to reduce GHG emissions
+from the commercial real estate sector within listed
+equity 67% per square meter by 2030 from a 2021
+base year.",2022-11-24 01:00:00
+40006670,"SK Securities, Co., Ltd",KR7001510007,001510,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.74°C,2021.0,2027.0,"TR:
+SK Securities commits to align its scope 1 + 2
+portfolio temperature score by investment value
+within private equity direct investments from 3.20°C
+in 2021 to 2.74°C by 2027.",2022-11-24 01:00:00
+40006670,"SK Securities, Co., Ltd",KR7001510007,001510,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.82°C,2021.0,2027.0,"TR:
+SK Securities commits to align its scope 1 + 2 + 3
+portfolio temperature score within private equity
+direct investments from 3.20°C in 2021 to 2.82°C
+by 2027.",2022-11-24 01:00:00
+40006069,SK Telecom,KR7017670001,017670,Telecommunication Services,Other,Near-term,Absolute,1+2,45.7%,2020.0,2030.0,SK Telecom commits to reduce absolute scope 1 and 2 GHG emissions 45.7% by 2030 from a 2020 base year.,2022-08-04 01:00:00
+40006069,SK Telecom,KR7017670001,017670,Telecommunication Services,Other,Near-term,Absolute,3,22.3%,2020.0,2030.0,SK Telecom also commits to reduce absolute scope 3 GHG emissions 22.3% within the same timeframe,2022-08-04 01:00:00
+40016543,SOLiD,KR7050890003,050890,Electrical Equipment and Machinery,Active,,,,,,,,2024-10-31 01:00:00
+40012451,Woori Financial Group,KR7316140003,316140,"Banks, Diverse Financials, Insurance",Extended,,,,,,,,2021-09-30 01:00:00
+40012451,Woori Financial Group,KR7316140003,316140,"Banks, Diverse Financials, Insurance",Other,Near-term,Absolute,1+2,42%,2022.0,2030.0,Woori Financial Group commits to reduce absolute scope 1 and 2 GHG emissions 42% by 2030 from a 2022 base year.,2023-08-24 01:00:00
+40012451,Woori Financial Group,KR7316140003,316140,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,64.9%,2022.0,2030.0,"SDA:
+Woori Financial Group commits to reduce GHG emissions from the commercial real estate sector within its corporate loan portfolio 64.9% per square meter by 2030 from a 2022 base year.",2023-08-24 01:00:00
+40012451,Woori Financial Group,KR7316140003,316140,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,70.1%,2022.0,2030.0,"SDA:
+Woori Financial Group commits to reduce its electricity generation project finance portfolio GHG emissions 70.1% per kWh by 2030 from a 2022 base year.",2023-08-24 01:00:00
+40012451,Woori Financial Group,KR7316140003,316140,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,71%,2022.0,2030.0,"SDA:
+Woori Financial Group commits to reduce GHG emissions from the electricity generation sector within its corporate loan and private equity portfolio 71% per kWh by 2030 from a 2022 base year.",2023-08-24 01:00:00
+40012451,Woori Financial Group,KR7316140003,316140,"Banks, Diverse Financials, Insurance",Other,Near-term,Intensity,3,20.7%,2022.0,2030.0,"SDA:
+Woori Financial Group commits to reduce GHG emissions from the cement sector within its listed equity, corporate bond and corporate loan portfolio 20.7% per ton by 2030 from a 2022 base year.",2023-08-24 01:00:00
+40012451,Woori Financial Group,KR7316140003,316140,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.73°C,2022.0,2027.0,"TR:
+Woori Financial Group commits to align its scope 1 + 2 portfolio temperature score by invested value within the aluminum sector of its corporate loan portfolio from 3.2°C in 2022 to 2.73°C by 2027.",2023-08-24 01:00:00
+40012451,Woori Financial Group,KR7316140003,316140,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.73°C,2022.0,2027.0,"TR:
+Woori Financial Group commits to align its scope 1 + 2 + 3 portfolio temperature score by invested value within the aluminum sector of its corporate loan portfolio from 3.2°C in 2022 to 2.73°C by 2027.",2023-08-24 01:00:00
+40012451,Woori Financial Group,KR7316140003,316140,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.64°C,2022.0,2027.0,"TR:
+Woori Financial Group commits to align its scope 1 + 2 portfolio temperature score by invested value within the iron and steel sectors of its listed equity, corporate bond, corporate loan and private equity portfolio from 3.08°C in 2022 to 2.64°C by 2027.",2023-08-24 01:00:00
+40012451,Woori Financial Group,KR7316140003,316140,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.64°C,2022.0,2027.0,"TR:
+Woori Financial Group commits to align its scope 1 + 2 + 3 portfolio temperature score by invested value within the iron and steel sector of its listed equity, corporate bond, corporate loan and private equity portfolio from 3.08°C in 2022 to 2.64°C by 2027.",2023-08-24 01:00:00
+40012451,Woori Financial Group,KR7316140003,316140,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.73°C,2022.0,2027.0,"TR:
+Woori Financial Group commits to align its scope 1 + 2 portfolio temperature score by invested value within the pulp and paper sector of its corporate bond and corporate loan portfolio from 3.2°C in 2022 to 2.73°C by 2027.",2023-08-24 01:00:00
+40012451,Woori Financial Group,KR7316140003,316140,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.73°C,2022.0,2027.0,"TR:
+Woori Financial Group commits to align its scope 1 + 2 + 3 portfolio temperature score by invested value within the pulp and paper sector of its corporate bond and corporate loan portfolio from 3.2°C in 2022 to 2.73°C by 2027.",2023-08-24 01:00:00
+40012451,Woori Financial Group,KR7316140003,316140,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.73°C,2022.0,2027.0,"TR:
+Woori Financial Group commits to align its scope 1 + 2 portfolio temperature score by invested value within the transportation sector (passenger) of its corporate bond and corporate loan portfolio from 3.2°C in 2022 to 2.73°C by 2027.",2023-08-24 01:00:00
+40012451,Woori Financial Group,KR7316140003,316140,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.73°C,2022.0,2027.0,"TR:
+Woori Financial Group commits to align its scope 1 + 2 + 3 portfolio temperature score by invested value within the transportation sector (passenger) of its corporate bond and corporate loan portfolio from 3.2°C in 2022 to 2.73°C by 2027.",2023-08-24 01:00:00
+40012451,Woori Financial Group,KR7316140003,316140,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.70°C,2022.0,2027.0,"TR:
+Woori Financial Group commits to align its scope 1 + 2 portfolio temperature score by invested value within the transportation sector (freight) of its corporate bond and corporate loan portfolio from 3.16°C in 2022 to 2.70°C by 2027.",2023-08-24 01:00:00
+40012451,Woori Financial Group,KR7316140003,316140,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.71°C,2022.0,2027.0,"TR:
+Woori Financial Group commits to align its scope 1 + 2 + 3 portfolio temperature score by invested value within the transportation sector (freight) of its corporate bond and corporate loan portfolio from 3.18°C in 2022 to 2.71°C by 2027.",2023-08-24 01:00:00
+40012451,Woori Financial Group,KR7316140003,316140,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.73°C,2022.0,2027.0,"TR:
+Woori Financial Group commits to align its scope 1 + 2 portfolio temperature score by invested value within the transportation sector (air) of its corporate loan portfolio from 3.2°C in 2022 to 2.73°C by 2027.",2023-08-24 01:00:00
+40012451,Woori Financial Group,KR7316140003,316140,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.73°C,2022.0,2027.0,"TR:
+Woori Financial Group commits to align its scope 1 + 2 + 3 portfolio temperature score by invested value within the transportation sector (air) of its corporate loan portfolio from 3.2°C in 2022 to 2.73°C by 2027.",2023-08-24 01:00:00
+40012451,Woori Financial Group,KR7316140003,316140,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.37°C,2022.0,2027.0,"TR:
+Woori Financial Group commits to align its scope 1 + 2 portfolio temperature score by invested value within the chemical sector of its corporate bond and corporate loan portfolio from 2.71°C in 2022 to 2.37°C by 2027.",2023-08-24 01:00:00
+40012451,Woori Financial Group,KR7316140003,316140,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.53°C,2022.0,2027.0,"TR:
+Woori Financial Group commits to align their scope 1 + 2 + 3 portfolio temperature score by invested value within the chemical sector of its corporate bond and corporate loan portfolio from 2.93°C in 2022 to 2.53°C by 2027.",2023-08-24 01:00:00
+40012451,Woori Financial Group,KR7316140003,316140,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.56°C,2022.0,2027.0,"TR:
+Woori Financial Group commits to align its scope 1 + 2 portfolio temperature score by invested value within other sectors of its listed equity, corporate bond, corporate loan and REITs portfolio from 2.97°C in 2022 to 2.56°C by 2027.",2023-08-24 01:00:00
+40012451,Woori Financial Group,KR7316140003,316140,"Banks, Diverse Financials, Insurance",Other,Near-term,Engagement,3,2.56°C,2022.0,2027.0,"TR:
+Woori Financial Group commits to align their scope 1 + 2 + 3 portfolio temperature score by invested value within other sectors of its listed equity, corporate bond, corporate loan and REITs portfolio from 2.97°C in 2022 to 2.56°C by 2027.",2023-08-24 01:00:00
+40012451,Woori Financial Group,KR7316140003,316140,"Banks, Diverse Financials, Insurance",Validated Targets,,,,,,,,2021-09-30 01:00:00
+40028104,ALTEOGEN,KR7196170005,196170,"Pharmaceuticals, Biotechnology and Life Sciences",Other,Near-term,Absolute,1+2,63%,2024.0,2035.0,ALTEOGEN commits to reduce absolute scope 1 and 2 GHG emissions 63.0% by 2035 from a 2024 base year.,2026-04-23 01:00:00
+40028104,ALTEOGEN,KR7196170005,196170,"Pharmaceuticals, Biotechnology and Life Sciences",Other,Near-term,Absolute,3,38%,2024.0,2035.0,"ALTEOGEN commits to reduce absolute scope 3 GHG emissions from purchased goods and services, business travel and upstream leased assets 38.0% by 2035 from a 2024 base year.",2026-04-23 01:00:00
+40029650,"RedcapTour Co., Ltd.",KR7038390001,038390,"Hotels, Restaurants and Leisure, and Tourism Services",Other,Near-term,Absolute,1+2,54.6%,2023.0,2033.0,"RedcapTour Co., Ltd. commits to reduce absolute scope 1 and 2 GHG emissions 54.6% by 2033 from a 2023 base year.",2026-06-11 01:00:00
+40029650,"RedcapTour Co., Ltd.",KR7038390001,038390,"Hotels, Restaurants and Leisure, and Tourism Services",Other,Near-term,Absolute,3,32.5%,2023.0,2033.0,"RedcapTour Co., Ltd. commits to reduce absolute scope 3 GHG emissions from fuel- and energy-related activities, upstream transportation and distribution and use of sold products 32.5% by 2033 from a 2023 base year.",2026-06-11 01:00:00
+40021725,Lunit,KR7328130000,328130,Healthcare Equipment and Supplies,Other,Near-term,Absolute,1+2,63%,2025.0,2035.0,Lunit commits to reduce absolute scope 1 and 2 GHG emissions 63.0% by 2035 from a 2025 base year.,2026-09-03 01:00:00
+40021725,Lunit,KR7328130000,328130,Healthcare Equipment and Supplies,Other,Near-term,Absolute,3,37.5%,2025.0,2035.0,Lunit commits to reduce absolute scope 3 GHG emissions 37.5% by 2035 from a 2025 base year.,2026-09-03 01:00:00

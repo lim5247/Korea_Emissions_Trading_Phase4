@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="488.7pt" height="158.544pt" viewBox="0 0 488.7 158.544" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-20T11:23:50.673978</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 158.544 
+L 488.7 158.544 
+L 488.7 0 
+L 0 0 
+L 0 158.544 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="table_1">
+    <g id="patch_2">
+     <path d="M 7.2 41.472 
+L 177.948 41.472 
+L 177.948 16.272 
+L 7.2 16.272 
+z
+" style="fill: #eef1ef; stroke: #dfe6e1; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_1">
+     <text style="font-weight: 700; font-size: 14px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="92.574" y="33.072" transform="rotate(-0 92.574 33.072)">방식</text>
+    </g>
+    <g id="patch_3">
+     <path d="M 177.948 41.472 
+L 263.322 41.472 
+L 263.322 16.272 
+L 177.948 16.272 
+z
+" style="fill: #eef1ef; stroke: #dfe6e1; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_2">
+     <text style="font-weight: 700; font-size: 14px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="220.635" y="33.072" transform="rotate(-0 220.635 33.072)">WAPE</text>
+    </g>
+    <g id="patch_4">
+     <path d="M 263.322 41.472 
+L 367.668 41.472 
+L 367.668 16.272 
+L 263.322 16.272 
+z
+" style="fill: #eef1ef; stroke: #dfe6e1; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_3">
+     <text style="font-weight: 700; font-size: 14px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="315.495" y="33.072" transform="rotate(-0 315.495 33.072)">2026년 변화</text>
+    </g>
+    <g id="patch_5">
+     <path d="M 367.668 41.472 
+L 481.5 41.472 
+L 481.5 16.272 
+L 367.668 16.272 
+z
+" style="fill: #eef1ef; stroke: #dfe6e1; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_4">
+     <text style="font-weight: 700; font-size: 14px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="424.584" y="33.072" transform="rotate(-0 424.584 33.072)">선이 꺾이는 회사</text>
+    </g>
+    <g id="patch_6">
+     <path d="M 7.2 66.672 
+L 177.948 66.672 
+L 177.948 41.472 
+L 7.2 41.472 
+L 7.2 66.672 
+z
+" style="fill: none; stroke: #dfe6e1; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_5">
+     <text style="font-size: 14px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="92.574" y="58.272" transform="rotate(-0 92.574 58.272)">M1w만</text>
+    </g>
+    <g id="patch_7">
+     <path d="M 177.948 66.672 
+L 263.322 66.672 
+L 263.322 41.472 
+L 177.948 41.472 
+L 177.948 66.672 
+z
+" style="fill: none; stroke: #dfe6e1; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 14px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="220.635" y="58.272" transform="rotate(-0 220.635 58.272)">14.55%</text>
+    </g>
+    <g id="patch_8">
+     <path d="M 263.322 66.672 
+L 367.668 66.672 
+L 367.668 41.472 
+L 263.322 41.472 
+L 263.322 66.672 
+z
+" style="fill: none; stroke: #dfe6e1; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 14px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="315.495" y="58.272" transform="rotate(-0 315.495 58.272)">-5.0%</text>
+    </g>
+    <g id="patch_9">
+     <path d="M 367.668 66.672 
+L 481.5 66.672 
+L 481.5 41.472 
+L 367.668 41.472 
+L 367.668 66.672 
+z
+" style="fill: none; stroke: #dfe6e1; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 14px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="424.584" y="58.272" transform="rotate(-0 424.584 58.272)">42개</text>
+    </g>
+    <g id="patch_10">
+     <path d="M 7.2 91.872 
+L 177.948 91.872 
+L 177.948 66.672 
+L 7.2 66.672 
+L 7.2 91.872 
+z
+" style="fill: none; stroke: #dfe6e1; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 14px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="92.574" y="83.472" transform="rotate(-0 92.574 83.472)">첫해만 B1</text>
+    </g>
+    <g id="patch_11">
+     <path d="M 177.948 91.872 
+L 263.322 91.872 
+L 263.322 66.672 
+L 177.948 66.672 
+L 177.948 91.872 
+z
+" style="fill: none; stroke: #dfe6e1; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 14px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="220.635" y="83.472" transform="rotate(-0 220.635 83.472)">14.25%</text>
+    </g>
+    <g id="patch_12">
+     <path d="M 263.322 91.872 
+L 367.668 91.872 
+L 367.668 66.672 
+L 263.322 66.672 
+L 263.322 91.872 
+z
+" style="fill: none; stroke: #dfe6e1; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 14px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="315.495" y="83.472" transform="rotate(-0 315.495 83.472)">-2.0%</text>
+    </g>
+    <g id="patch_13">
+     <path d="M 367.668 91.872 
+L 481.5 91.872 
+L 481.5 66.672 
+L 367.668 66.672 
+L 367.668 91.872 
+z
+" style="fill: none; stroke: #dfe6e1; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_12">
+     <text style="font-size: 14px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="424.584" y="83.472" transform="rotate(-0 424.584 83.472)">67개</text>
+    </g>
+    <g id="patch_14">
+     <path d="M 7.2 117.072 
+L 177.948 117.072 
+L 177.948 91.872 
+L 7.2 91.872 
+L 7.2 117.072 
+z
+" style="fill: none; stroke: #dfe6e1; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_13">
+     <text style="font-size: 14px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="92.574" y="108.672" transform="rotate(-0 92.574 108.672)">첫해만 반반</text>
+    </g>
+    <g id="patch_15">
+     <path d="M 177.948 117.072 
+L 263.322 117.072 
+L 263.322 91.872 
+L 177.948 91.872 
+L 177.948 117.072 
+z
+" style="fill: none; stroke: #dfe6e1; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 14px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="220.635" y="108.672" transform="rotate(-0 220.635 108.672)">14.30%</text>
+    </g>
+    <g id="patch_16">
+     <path d="M 263.322 117.072 
+L 367.668 117.072 
+L 367.668 91.872 
+L 263.322 91.872 
+L 263.322 117.072 
+z
+" style="fill: none; stroke: #dfe6e1; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_15">
+     <text style="font-size: 14px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="315.495" y="108.672" transform="rotate(-0 315.495 108.672)">-3.5%</text>
+    </g>
+    <g id="patch_17">
+     <path d="M 367.668 117.072 
+L 481.5 117.072 
+L 481.5 91.872 
+L 367.668 91.872 
+L 367.668 117.072 
+z
+" style="fill: none; stroke: #dfe6e1; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 14px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="424.584" y="108.672" transform="rotate(-0 424.584 108.672)">9개</text>
+    </g>
+    <g id="patch_18">
+     <path d="M 7.2 142.272 
+L 177.948 142.272 
+L 177.948 117.072 
+L 7.2 117.072 
+z
+" style="fill: #fbe9e5; stroke: #dfe6e1; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_17">
+     <text style="font-weight: 700; font-size: 14px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="92.574" y="133.872" transform="rotate(-0 92.574 133.872)">점점 넘어가기 (채택)</text>
+    </g>
+    <g id="patch_19">
+     <path d="M 177.948 142.272 
+L 263.322 142.272 
+L 263.322 117.072 
+L 177.948 117.072 
+z
+" style="fill: #fbe9e5; stroke: #dfe6e1; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_18">
+     <text style="font-weight: 700; font-size: 14px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="220.635" y="133.872" transform="rotate(-0 220.635 133.872)">14.21%</text>
+    </g>
+    <g id="patch_20">
+     <path d="M 263.322 142.272 
+L 367.668 142.272 
+L 367.668 117.072 
+L 263.322 117.072 
+z
+" style="fill: #fbe9e5; stroke: #dfe6e1; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_19">
+     <text style="font-weight: 700; font-size: 14px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="315.495" y="133.872" transform="rotate(-0 315.495 133.872)">-2.9%</text>
+    </g>
+    <g id="patch_21">
+     <path d="M 367.668 142.272 
+L 481.5 142.272 
+L 481.5 117.072 
+L 367.668 117.072 
+z
+" style="fill: #fbe9e5; stroke: #dfe6e1; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_20">
+     <text style="font-weight: 700; font-size: 14px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="424.584" y="133.872" transform="rotate(-0 424.584 133.872)">0개</text>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

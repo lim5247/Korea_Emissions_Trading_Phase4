@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="488.7pt" height="307.124pt" viewBox="0 0 488.7 307.124" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-21T05:24:54.056263</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 307.124 
+L 488.7 307.124 
+L 488.7 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 7.2 280.824 
+L 481.5 280.824 
+L 481.5 25.8 
+L 7.2 25.8 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 28.759091 280.824 
+L 98.615363 280.824 
+L 98.615363 232.863795 
+L 28.759091 232.863795 
+z
+" clip-path="url(#pe789373aca)" style="fill: #9aa5a0"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 149.20094 280.824 
+L 219.057212 280.824 
+L 219.057212 199.759072 
+L 149.20094 199.759072 
+z
+" clip-path="url(#pe789373aca)" style="fill: #2c5d8f"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 269.642788 280.824 
+L 339.49906 280.824 
+L 339.49906 120.307737 
+L 269.642788 120.307737 
+z
+" clip-path="url(#pe789373aca)" style="fill: #c8553d"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 390.084637 280.824 
+L 459.940909 280.824 
+L 459.940909 59.064 
+L 390.084637 59.064 
+z
+" clip-path="url(#pe789373aca)" style="fill: #1d2a24"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 13px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="63.687227" y="296.024" transform="rotate(-0 63.687227 296.024)">3차 회귀</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 13px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="184.129076" y="296.024" transform="rotate(-0 184.129076 296.024)">현재 유지</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 13px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="304.570924" y="296.024" transform="rotate(-0 304.570924 296.024)">IEA 현행정책</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 13px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="425.012773" y="296.024" transform="rotate(-0 425.012773 296.024)">전환 필요</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="patch_7">
+    <path d="M 7.2 280.824 
+L 481.5 280.824 
+" style="fill: none; stroke: #dfe6e1; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="63.687227" y="228.730069" transform="rotate(-0 63.687227 228.730069)">7.0조</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="184.129076" y="195.625347" transform="rotate(-0 184.129076 195.625347)">11.8조</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="304.570924" y="116.174012" transform="rotate(-0 304.570924 116.174012)">23.3조</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="425.012773" y="54.930275" transform="rotate(-0 425.012773 54.930275)">32.2조</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 14px; font-family: 'Apple SD Gothic Neo'; text-anchor: start; fill: #5b6b63" x="7.2" y="19.8" transform="rotate(-0 7.2 19.8)">4차 5년(2026~2030) 탄소비용 합계</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pe789373aca">
+   <rect x="7.2" y="25.8" width="474.3" height="255.024"/>
+  </clipPath>
+ </defs>
+</svg>

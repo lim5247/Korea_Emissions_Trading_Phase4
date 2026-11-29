@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="719.28pt" height="344.104pt" viewBox="0 0 719.28 344.104" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-21T05:09:15.579221</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 344.104 
+L 719.28 344.104 
+L 719.28 0 
+L 0 0 
+L 0 344.104 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 98.28 283.924 
+L 346.28 283.924 
+L 346.28 28.9 
+L 98.28 28.9 
+L 98.28 283.924 
+z
+" style="fill: none"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 98.28 196.2595 
+L 271.88 196.2595 
+L 271.88 116.5645 
+L 98.28 116.5645 
+z
+" clip-path="url(#pfc00817dfb)" style="fill: #2c5d8f"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 271.88 196.2595 
+L 346.28 196.2595 
+L 346.28 116.5645 
+L 271.88 116.5645 
+z
+" clip-path="url(#pfc00817dfb)" style="fill: #b9c4bf"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #ffffff" x="185.08" y="160.912" transform="rotate(-0 185.08 160.912)">궤도 위 14</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 14px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="309.08" y="160.612" transform="rotate(-0 309.08 160.612)">6</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 13px; font-family: 'Apple SD Gothic Neo'; text-anchor: start; fill: #1d2a24" x="98.28" y="18.9" transform="rotate(-0 98.28 18.9)">① 약속 궤도: 20개 중 14개가 지키는 중</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_5">
+    <path d="M 402.08 283.924 
+L 712.08 283.924 
+L 712.08 28.9 
+L 402.08 28.9 
+L 402.08 283.924 
+z
+" style="fill: none"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 402.08 272.332 
+L 619.08 272.332 
+L 619.08 195.052 
+L 402.08 195.052 
+z
+" clip-path="url(#p3159a7d9e2)" style="fill: #c8553d"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 402.08 117.772 
+L 505.413333 117.772 
+L 505.413333 40.492 
+L 402.08 40.492 
+z
+" clip-path="url(#p3159a7d9e2)" style="fill: #b9c4bf"/>
+   </g>
+   <g id="matplotlib.axis_3"/>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_1">
+     <g id="line2d_1"/>
+     <g id="text_4">
+      <text style="font-size: 13px; font-family: 'Apple SD Gothic Neo'; text-anchor: end; fill: #1d2a24" x="398.58" y="239.542" transform="rotate(-0 398.58 239.542)">배출 비중</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_2"/>
+     <g id="text_5">
+      <text style="font-size: 13px; font-family: 'Apple SD Gothic Neo'; text-anchor: end; fill: #1d2a24" x="398.58" y="84.982" transform="rotate(-0 398.58 84.982)">기업 수</text>
+     </g>
+    </g>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'Apple SD Gothic Neo'; text-anchor: start; fill: #c8553d" x="626.83" y="238.492" transform="rotate(-0 626.83 238.492)">42%</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 14px; font-family: 'Apple SD Gothic Neo'; text-anchor: start; fill: #1d2a24" x="513.163333" y="83.332" transform="rotate(-0 513.163333 83.332)">20% (4곳)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 13px; font-family: 'Apple SD Gothic Neo'; text-anchor: start; fill: #1d2a24" x="402.08" y="18.9" transform="rotate(-0 402.08 18.9)">② 업종 흐름만 따라가도 되는 '쉬운 목표'</text>
+   </g>
+  </g>
+  <g id="text_9">
+   <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo'; text-anchor: start; fill: #5b6b63" x="7.2" y="333.604" transform="rotate(-0 7.2 333.604)">지속가능경영보고서 목표 20개 기업 (2025 거래제 배출의 약 48%) · 쉬운 목표 4곳은 철강 3곳 + 화학 1곳</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pfc00817dfb">
+   <rect x="98.28" y="28.9" width="248" height="255.024"/>
+  </clipPath>
+  <clipPath id="p3159a7d9e2">
+   <rect x="402.08" y="28.9" width="310" height="255.024"/>
+  </clipPath>
+ </defs>
+</svg>

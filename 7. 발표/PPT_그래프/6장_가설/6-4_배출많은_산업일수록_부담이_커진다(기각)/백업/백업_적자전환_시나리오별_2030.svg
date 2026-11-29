@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="544.5pt" height="332.012pt" viewBox="0 0 544.5 332.012" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-20T12:41:18.800625</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 332.012 
+L 544.5 332.012 
+L 544.5 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 7.2 290.112 
+L 537.3 290.112 
+L 537.3 24 
+L 7.2 24 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 31.295455 290.112 
+L 107.101379 290.112 
+L 107.101379 290.112 
+L 31.295455 290.112 
+z
+" clip-path="url(#peef3136f49)" style="fill: #c8553d"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 166.663177 290.112 
+L 242.469101 290.112 
+L 242.469101 246.958703 
+L 166.663177 246.958703 
+z
+" clip-path="url(#peef3136f49)" style="fill: #c8553d"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 302.030899 290.112 
+L 377.836823 290.112 
+L 377.836823 225.382054 
+L 302.030899 225.382054 
+z
+" clip-path="url(#peef3136f49)" style="fill: #c8553d"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 437.398621 290.112 
+L 513.204545 290.112 
+L 513.204545 218.189838 
+L 437.398621 218.189838 
+z
+" clip-path="url(#peef3136f49)" style="fill: #c8553d"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 31.295455 290.112 
+L 107.101379 290.112 
+L 107.101379 282.919784 
+L 31.295455 282.919784 
+z
+" clip-path="url(#peef3136f49)" style="fill: #b9c4bf"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 166.663177 246.958703 
+L 242.469101 246.958703 
+L 242.469101 218.189838 
+L 166.663177 218.189838 
+z
+" clip-path="url(#peef3136f49)" style="fill: #b9c4bf"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 302.030899 225.382054 
+L 377.836823 225.382054 
+L 377.836823 103.114378 
+L 302.030899 103.114378 
+z
+" clip-path="url(#peef3136f49)" style="fill: #b9c4bf"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 437.398621 218.189838 
+L 513.204545 218.189838 
+L 513.204545 59.961081 
+L 437.398621 59.961081 
+z
+" clip-path="url(#peef3136f49)" style="fill: #b9c4bf"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 13px; font-family: 'Apple SD Gothic Neo'; fill: #1d2a24" transform="translate(47.138026 305.312)">3차 회귀</text>
+      <text style="font-size: 13px; font-family: 'Apple SD Gothic Neo'; fill: #1d2a24" transform="translate(57.133807 320.912)">(1만)</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 13px; font-family: 'Apple SD Gothic Neo'; fill: #1d2a24" transform="translate(180.366842 305.312)">현재 유지</text>
+      <text style="font-size: 13px; font-family: 'Apple SD Gothic Neo'; fill: #1d2a24" transform="translate(191.338639 320.912)">(3만)</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 13px; font-family: 'Apple SD Gothic Neo'; fill: #1d2a24" transform="translate(306.543158 305.312)">IEA 현행정책</text>
+      <text style="font-size: 13px; font-family: 'Apple SD Gothic Neo'; fill: #1d2a24" transform="translate(321.727767 320.912)">(7.8만)</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 13px; font-family: 'Apple SD Gothic Neo'; fill: #1d2a24" transform="translate(451.102286 305.312)">전환 필요</text>
+      <text style="font-size: 13px; font-family: 'Apple SD Gothic Neo'; fill: #1d2a24" transform="translate(456.203771 320.912)">(11.5만)</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="patch_11">
+    <path d="M 7.2 290.112 
+L 537.3 290.112 
+" style="fill: none; stroke: #dfe6e1; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="69.198417" y="278.604454" transform="rotate(-0 69.198417 278.604454)">1곳</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="204.566139" y="213.874508" transform="rotate(-0 204.566139 213.874508)">10곳</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #ffffff" x="204.566139" y="272.135351" transform="rotate(-0 204.566139 272.135351)">6</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 12px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="204.566139" y="236.17427" transform="rotate(-0 204.566139 236.17427)">4</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="339.933861" y="98.799049" transform="rotate(-0 339.933861 98.799049)">26곳</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #ffffff" x="339.933861" y="261.347027" transform="rotate(-0 339.933861 261.347027)">9</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 12px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="339.933861" y="167.848216" transform="rotate(-0 339.933861 167.848216)">17</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="475.301583" y="55.645751" transform="rotate(-0 475.301583 55.645751)">32곳</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #ffffff" x="475.301583" y="257.750919" transform="rotate(-0 475.301583 257.750919)">10</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 12px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="475.301583" y="142.675459" transform="rotate(-0 475.301583 142.675459)">22</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 12px; font-family: 'Apple SD Gothic Neo'; text-anchor: start; fill: #5b6b63" x="7.2" y="18" transform="rotate(-0 7.2 18)">2030년 적자 전환 단위 수 (재무 있는 584개 중, 이월 포함)</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_12">
+     <path d="M 18 45.6 
+L 42 45.6 
+L 42 37.2 
+L 18 37.2 
+z
+" style="fill: #c8553d"/>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 12px; font-family: 'Apple SD Gothic Neo'; text-anchor: start" x="51.6" y="45.6" transform="rotate(-0 51.6 45.6)">발전</text>
+    </g>
+    <g id="patch_13">
+     <path d="M 18 66 
+L 42 66 
+L 42 57.6 
+L 18 57.6 
+z
+" style="fill: #b9c4bf"/>
+    </g>
+    <g id="text_17">
+     <text style="font-size: 12px; font-family: 'Apple SD Gothic Neo'; text-anchor: start" x="51.6" y="66" transform="rotate(-0 51.6 66)">발전 외</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="peef3136f49">
+   <rect x="7.2" y="24" width="530.1" height="266.112"/>
+  </clipPath>
+ </defs>
+</svg>

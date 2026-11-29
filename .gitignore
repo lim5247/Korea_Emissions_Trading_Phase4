@@ -1,0 +1,22 @@
+# 대용량 원본(보고서 PDF, 원천 데이터)은 올리지 않음
+*.pdf
+**/data/raw/
+
+# 환경·캐시
+.env
+__pycache__/
+.ipynb_checkpoints/
+desktop.ini
+*.tmp
+~$*
+
+# GitHub 권장 크기(50MB) 넘는 민감도 표
+**/민감도_결과표_*.csv
+
+# 바로가기·드라이브 링크
+*.lnk
+*.gdoc
+
+# 공개하지 않는 개인 정리 파일
+가설_인사이트_정리.html
+_회의록_로컬/

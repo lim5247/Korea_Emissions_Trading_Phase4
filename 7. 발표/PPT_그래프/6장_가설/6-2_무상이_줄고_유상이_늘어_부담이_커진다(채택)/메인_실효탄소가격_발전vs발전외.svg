@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="592.556406pt" height="299.612pt" viewBox="0 0 592.556406 299.612" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-20T12:41:18.586906</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M -0 299.612 
+L 592.556406 299.612 
+L 592.556406 0 
+L -0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 55.256406 273.312 
+L 585.356406 273.312 
+L 585.356406 7.2 
+L 55.256406 7.2 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 13px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="87.062406" y="288.512" transform="rotate(-0 87.062406 288.512)">2026</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 13px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="193.082406" y="288.512" transform="rotate(-0 193.082406 288.512)">2027</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 13px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="299.102406" y="288.512" transform="rotate(-0 299.102406 288.512)">2028</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 13px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="405.122406" y="288.512" transform="rotate(-0 405.122406 288.512)">2029</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 13px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #1d2a24" x="511.142406" y="288.512" transform="rotate(-0 511.142406 288.512)">2030</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_6">
+      <path d="M 55.256406 262.37589 
+L 585.356406 262.37589 
+" clip-path="url(#pd40e1b7546)" style="fill: none; stroke: #dfe6e1; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_7"/>
+     <g id="text_6">
+      <text style="font-size: 13px; font-family: 'Apple SD Gothic Neo'; text-anchor: end; fill: #1d2a24" x="51.756406" y="268.22589" transform="rotate(-0 51.756406 268.22589)">0%</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8">
+      <path d="M 55.256406 189.468493 
+L 585.356406 189.468493 
+" clip-path="url(#pd40e1b7546)" style="fill: none; stroke: #dfe6e1; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_9"/>
+     <g id="text_7">
+      <text style="font-size: 13px; font-family: 'Apple SD Gothic Neo'; text-anchor: end; fill: #1d2a24" x="51.756406" y="195.318493" transform="rotate(-0 51.756406 195.318493)">20%</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_10">
+      <path d="M 55.256406 116.561096 
+L 585.356406 116.561096 
+" clip-path="url(#pd40e1b7546)" style="fill: none; stroke: #dfe6e1; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_11"/>
+     <g id="text_8">
+      <text style="font-size: 13px; font-family: 'Apple SD Gothic Neo'; text-anchor: end; fill: #1d2a24" x="51.756406" y="122.411096" transform="rotate(-0 51.756406 122.411096)">40%</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_12">
+      <path d="M 55.256406 43.653699 
+L 585.356406 43.653699 
+" clip-path="url(#pd40e1b7546)" style="fill: none; stroke: #dfe6e1; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_13"/>
+     <g id="text_9">
+      <text style="font-size: 13px; font-family: 'Apple SD Gothic Neo'; text-anchor: end; fill: #1d2a24" x="51.756406" y="49.503699" transform="rotate(-0 51.756406 49.503699)">60%</text>
+     </g>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 12px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #5b6b63" x="18" y="140.256" transform="rotate(-90 18 140.256)">배출 1t당 실제로 내는 돈 ÷ 시장가</text>
+    </g>
+   </g>
+   <g id="line2d_14">
+    <path d="M 87.062406 177.438773 
+L 193.082406 155.566553 
+L 299.102406 127.132668 
+L 405.122406 87.398137 
+L 511.142406 43.653699 
+" clip-path="url(#pd40e1b7546)" style="fill: none; stroke: #c8553d; stroke-width: 3.2; stroke-linecap: square"/>
+    <defs>
+     <path id="m8790082fee" d="M 0 3.5 
+C 0.928211 3.5 1.81853 3.131218 2.474874 2.474874 
+C 3.131218 1.81853 3.5 0.928211 3.5 0 
+C 3.5 -0.928211 3.131218 -1.81853 2.474874 -2.474874 
+C 1.81853 -3.131218 0.928211 -3.5 0 -3.5 
+C -0.928211 -3.5 -1.81853 -3.131218 -2.474874 -2.474874 
+C -3.131218 -1.81853 -3.5 -0.928211 -3.5 0 
+C -3.5 0.928211 -3.131218 1.81853 -2.474874 2.474874 
+C -1.81853 3.131218 -0.928211 3.5 0 3.5 
+z
+" style="stroke: #c8553d"/>
+    </defs>
+    <g clip-path="url(#pd40e1b7546)">
+     <use xlink:href="#m8790082fee" x="87.062406" y="177.438773" style="fill: #c8553d; stroke: #c8553d"/>
+     <use xlink:href="#m8790082fee" x="193.082406" y="155.566553" style="fill: #c8553d; stroke: #c8553d"/>
+     <use xlink:href="#m8790082fee" x="299.102406" y="127.132668" style="fill: #c8553d; stroke: #c8553d"/>
+     <use xlink:href="#m8790082fee" x="405.122406" y="87.398137" style="fill: #c8553d; stroke: #c8553d"/>
+     <use xlink:href="#m8790082fee" x="511.142406" y="43.653699" style="fill: #c8553d; stroke: #c8553d"/>
+    </g>
+   </g>
+   <g id="line2d_15">
+    <path d="M 87.062406 225.557655 
+L 193.082406 227.015803 
+L 299.102406 232.119321 
+L 405.122406 233.212932 
+L 511.142406 230.661173 
+" clip-path="url(#pd40e1b7546)" style="fill: none; stroke: #5b6b63; stroke-width: 3.2; stroke-linecap: square"/>
+    <defs>
+     <path id="m64381890ca" d="M 0 3.5 
+C 0.928211 3.5 1.81853 3.131218 2.474874 2.474874 
+C 3.131218 1.81853 3.5 0.928211 3.5 0 
+C 3.5 -0.928211 3.131218 -1.81853 2.474874 -2.474874 
+C 1.81853 -3.131218 0.928211 -3.5 0 -3.5 
+C -0.928211 -3.5 -1.81853 -3.131218 -2.474874 -2.474874 
+C -3.131218 -1.81853 -3.5 -0.928211 -3.5 0 
+C -3.5 0.928211 -3.131218 1.81853 -2.474874 2.474874 
+C -1.81853 3.131218 -0.928211 3.5 0 3.5 
+z
+" style="stroke: #5b6b63"/>
+    </defs>
+    <g clip-path="url(#pd40e1b7546)">
+     <use xlink:href="#m64381890ca" x="87.062406" y="225.557655" style="fill: #5b6b63; stroke: #5b6b63"/>
+     <use xlink:href="#m64381890ca" x="193.082406" y="227.015803" style="fill: #5b6b63; stroke: #5b6b63"/>
+     <use xlink:href="#m64381890ca" x="299.102406" y="232.119321" style="fill: #5b6b63; stroke: #5b6b63"/>
+     <use xlink:href="#m64381890ca" x="405.122406" y="233.212932" style="fill: #5b6b63; stroke: #5b6b63"/>
+     <use xlink:href="#m64381890ca" x="511.142406" y="230.661173" style="fill: #5b6b63; stroke: #5b6b63"/>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 55.256406 273.312 
+L 585.356406 273.312 
+" style="fill: none; stroke: #dfe6e1; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #c8553d" x="87.062406" y="168.325348" transform="rotate(-0 87.062406 168.325348)">23%</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 12px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #5b6b63" x="87.062406" y="245.607189" transform="rotate(-0 87.062406 245.607189)">10%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #c8553d" x="193.082406" y="146.453129" transform="rotate(-0 193.082406 146.453129)">29%</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 12px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #5b6b63" x="193.082406" y="247.065337" transform="rotate(-0 193.082406 247.065337)">10%</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #c8553d" x="299.102406" y="118.019244" transform="rotate(-0 299.102406 118.019244)">37%</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 12px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #5b6b63" x="299.102406" y="252.168855" transform="rotate(-0 299.102406 252.168855)">8%</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #c8553d" x="405.122406" y="78.284712" transform="rotate(-0 405.122406 78.284712)">48%</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 12px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #5b6b63" x="405.122406" y="253.262466" transform="rotate(-0 405.122406 253.262466)">8%</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #c8553d" x="511.142406" y="34.540274" transform="rotate(-0 511.142406 34.540274)">60%</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 12px; font-family: 'Apple SD Gothic Neo'; text-anchor: middle; fill: #5b6b63" x="511.142406" y="250.710707" transform="rotate(-0 511.142406 250.710707)">9%</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Apple SD Gothic Neo'; text-anchor: start; fill: #c8553d" x="527.045406" y="47.853699" transform="rotate(-0 527.045406 47.853699)">발전</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Apple SD Gothic Neo'; text-anchor: start; fill: #5b6b63" x="527.045406" y="234.861173" transform="rotate(-0 527.045406 234.861173)">발전 외</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pd40e1b7546">
+   <rect x="55.256406" y="7.2" width="530.1" height="266.112"/>
+  </clipPath>
+ </defs>
+</svg>

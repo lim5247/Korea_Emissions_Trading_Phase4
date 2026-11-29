@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Silkscreen:wght@400;700&display=swap">
+<style>
+:root { --navy:#1d2340; --cream:#fbf3df; --gold:#f7c948; --green:#3aa655; --red:#e04848; --dim:#6a6f85; }
+* { box-sizing: border-box; margin: 0; }
+body { background: #111; font-family: 'Do Hyeon', sans-serif; color: var(--navy); }
+.frame { position: relative; width: 1280px; height: 720px; overflow: hidden; margin-bottom: 20px; }
+.frame > canvas { position: absolute; inset: 0; width: 1280px; height: 720px; image-rendering: pixelated; }
+.box { background: var(--cream); border: 4px solid var(--navy); box-shadow: 0 5px 0 #0c1026; }
+.top { position: absolute; left: 20px; right: 20px; top: 14px; display: flex; gap: 14px; }
+.g { flex: 1; min-width: 0; padding: 10px 12px; display: flex; gap: 12px; align-items: center; }
+.g canvas { width: 40px; height: 40px; image-rendering: pixelated; }
+.g p { font-size: 22px; line-height: 1; }
+.g p small { font-size: 15px; color: var(--dim); margin-left: 6px; }
+.seg { display: flex; gap: 4px; margin-top: 4px; }
+.seg i { width: 14px; height: 14px; background: #e3dccb; border: 2px solid var(--navy); }
+.yr { flex: none; padding: 4px 18px; font-family: 'Silkscreen'; font-weight: 700; font-size: 40px; display: flex; align-items: center; }
+.dlg { position: absolute; left: 24px; right: 24px; padding: 14px 20px; font-size: 27px; line-height: 1.35; }
+.who { position: absolute; top: -22px; left: 14px; background: var(--green); color: #fff; padding: 2px 12px; border: 3px solid var(--navy); font-size: 20px; }
+.cards { position: absolute; left: 24px; right: 24px; bottom: 18px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.card { padding: 8px; }
+.card.on { outline: 5px solid var(--gold); transform: translateY(-6px); }
+.card canvas { width: 100%; height: 96px; border: 3px solid var(--navy); image-rendering: pixelated; display: block; }
+.card p { font-size: 26px; margin-top: 6px; text-align: center; }
+.tag { position: absolute; left: 24px; top: 104px; background: var(--navy); color: var(--gold); padding: 4px 12px; font-size: 22px; }
+/* 이름 */
+.title { position: absolute; left: 50%; top: 120px; transform: translateX(-50%); width: 640px; padding: 28px 34px; text-align: center; }
+.title h1 { font-weight: 400; font-size: 52px; }
+.title p { font-size: 22px; color: var(--dim); margin-top: 6px; }
+.inp { margin: 22px auto 0; display: flex; gap: 10px; justify-content: center; align-items: center; font-size: 28px; }
+.inp span.f { border: 4px solid var(--navy); background: #fff; padding: 6px 14px; width: 260px; text-align: left; }
+.inp span.f i { display: inline-block; width: 3px; height: 28px; background: var(--navy); vertical-align: -4px; margin-left: 2px; }
+.btn { background: var(--gold); border: 4px solid var(--navy); box-shadow: 0 4px 0 #0c1026; padding: 6px 18px; font-size: 26px; }
+/* 속보 */
+.news { position: absolute; left: 24px; right: 24px; bottom: 18px; display: grid; grid-template-columns: 1.4fr 1fr; gap: 18px; }
+.news .n { overflow: hidden; }
+.news .n b { display: flex; justify-content: space-between; background: var(--red); color: #fff; font-weight: 400; font-size: 23px; padding: 5px 14px; }
+.news .n h3 { font-weight: 400; font-size: 31px; line-height: 1.3; padding: 12px 16px; }
+.npc { display: flex; gap: 14px; align-items: center; padding: 14px; background: #ffe1dc; }
+.npc canvas { width: 84px; height: 84px; border: 3px solid var(--navy); image-rendering: pixelated; flex: none; }
+.npc p { font-size: 25px; line-height: 1.3; }
+.npc small { display: block; color: var(--dim); font-size: 19px; }
+/* 성적표 */
+.rep { position: absolute; left: 300px; right: 300px; top: 112px; padding: 18px 28px; }
+.rep h2 { font-weight: 400; font-size: 38px; text-align: center; }
+.rep .sub { text-align: center; color: var(--dim); font-size: 21px; }
+.r { display: grid; grid-template-columns: 40px 120px 1fr 56px; gap: 12px; align-items: center; font-size: 23px; margin-top: 10px; }
+.r small { display: block; font-size: 16px; color: var(--dim); }
+.cmp2 { margin-top: 14px; border-top: 3px dashed var(--navy); padding-top: 10px; font-size: 19px; display: grid; grid-template-columns: 1fr 1fr; gap: 6px 20px; }
+.cmp2 b { font-weight: 400; color: var(--dim); }
+.r canvas { width: 40px; height: 40px; image-rendering: pixelated; }
+.r .gr { font-family: 'Silkscreen'; font-weight: 700; font-size: 36px; text-align: center; }
+.cmp { margin-top: 18px; border-top: 3px dashed var(--navy); padding-top: 12px; font-size: 23px; text-align: center; }
+.stamp { position: absolute; right: 22px; top: 18px; border: 4px solid var(--red); color: var(--red); font-size: 22px; padding: 4px 10px; transform: rotate(8deg); }
+</style></head><body>
+
+<div class="frame" id="f0"><canvas id="c0" width="320" height="180"></canvas>
+  <div class="box title"><h1>배출권 장관의 5년</h1><p>2026년, 4차 배출권거래제를 맡게 되었습니다</p>
+    <div class="inp"><span class="f">임채은<i></i></span><span>장관</span></div>
+    <div style="margin-top:22px"><span class="btn">취임하기 ▶</span></div>
+    <p style="font-size:17px;margin-top:14px">이름은 이 화면에서만 쓰고 저장하지 않아요 · 비우면 "장관님"</p></div>
+</div>
+
+<div class="frame" id="f1"><canvas id="c1" width="320" height="180"></canvas>
+  <div class="top" id="t1"></div>
+  <span class="tag">결재 4/6</span>
+  <div class="box dlg" style="bottom:214px"><span class="who">보좌관</span>임채은 장관님, 철강·시멘트·석유화학은 배출의 35%를 내지만 비용은 5.5%만 내요. 이 업종들도 배출권을 사게 할까요?</div>
+  <div class="cards">
+    <div class="box card"><canvas id="k1" width="80" height="24"></canvas><p>지금처럼 공짜</p></div>
+    <div class="box card on"><canvas id="k2" width="80" height="24"></canvas><p>15%는 사게</p></div>
+    <div class="box card"><canvas id="k3" width="80" height="24"></canvas><p>30%는 사게</p></div>
+  </div>
+</div>
+
+<div class="frame" id="f2"><canvas id="c2" width="320" height="180"></canvas>
+  <div class="top" id="t2"></div>
+  <div class="news">
+    <div class="box n"><b><span>속보</span><span>2028</span></b><h3>철강·시멘트·석유화학 탄소비용 6,225억… 적자로 돌아선 곳 5곳</h3></div>
+    <div class="box npc"><canvas id="p1" width="16" height="16"></canvas><p><small>철강협회</small>장관님, 공장을 해외로 옮길 수밖에 없습니다!</p></div>
+  </div>
+</div>
+
+<div class="frame" id="f3"><canvas id="c3" width="320" height="180"></canvas>
+  <div class="top" id="t3"></div>
+  <div class="box rep"><span class="stamp">임기 종료</span>
+    <h2>임채은 장관 임기 성적표</h2><p class="sub">4차 배출권거래제 2026–2030 · 결말: 균형을 찾은 장관</p>
+    <div class="r"><canvas data-ic="leaf"></canvas><span>감축</span><span>2030 배출 434.2백만 t<small>총량 436.1백만 t 안</small></span><span class="gr" style="color:var(--green)">A</span></div>
+    <div class="r"><canvas data-ic="factory"></canvas><span>산업</span><span>적자 전환 8곳<small>실제 4차 계획 10곳</small></span><span class="gr" style="color:var(--green)">B</span></div>
+    <div class="r"><canvas data-ic="bulb"></canvas><span>전기요금</span><span>가구 월 1,340원<small>실제 4차 계획 1,460원</small></span><span class="gr" style="color:var(--green)">B</span></div>
+    <div class="r"><canvas data-ic="chart"></canvas><span>감축 신호</span><span>1톤당 8,290원<small>시장가의 28%</small></span><span class="gr" style="color:#d08a12">C</span></div>
+    <div class="cmp2">
+      <span><b>임채은 장관의 계획</b> 5년 14.0조 원</span><span><b>실제 4차 계획</b> 5년 11.8조 원</span>
+      <span><b>세계가 모두 이렇게 하면</b> 2°C 아래</span><span><b>실제 4차 계획</b> 2°C 넘게, 최대 3°C</span>
+    </div>
+  </div>
+</div>
+
+<script>
+const P = (ctx) => (x, y, w, h, c) => { ctx.fillStyle = c; ctx.fillRect(x, y, w, h); };
+function person(px, x, y, o) {
+  const { hair = '#3b2a20', suit = '#22305a', tie = '#d33', skin = '#f4c9a0', long = false, tablet = false, mad = false } = o || {};
+  px(x + 3, y, 10, 4, hair); px(x + 2, y + 2, 12, 3, hair); if (long) { px(x + 1, y + 3, 3, 10, hair); px(x + 12, y + 3, 3, 10, hair); }
+  px(x + 3, y + 4, 10, 8, skin); px(x + 3, y + 4, 10, 1, hair);
+  px(x + 5, y + 7, 2, 2, '#222'); px(x + 9, y + 7, 2, 2, '#222'); px(x + 4, y + 9, 2, 1, '#f39a9a'); px(x + 10, y + 9, 2, 1, '#f39a9a');
+  if (mad) { px(x + 4, y + 6, 3, 1, '#222'); px(x + 9, y + 6, 3, 1, '#222'); px(x + 6, y + 10, 4, 1, '#a0523a'); } else px(x + 7, y + 10, 2, 1, '#a0523a');
+  px(x + 2, y + 12, 12, 9, suit); px(x + 6, y + 12, 4, 3, '#fff'); px(x + 7, y + 13, 2, 5, tie);
+  px(x + 1, y + 13, 2, 6, suit); px(x + 13, y + 13, 2, 6, suit);
+  if (tablet) { px(x + 10, y + 15, 6, 5, '#333'); px(x + 11, y + 16, 4, 3, '#8fd0ff'); }
+}
+function office(id, o = {}) {
+  const px = P(document.getElementById(id).getContext('2d'));
+  px(0, 0, 320, 180, '#8b5a3c'); for (let x = 0; x < 320; x += 14) px(x, 26, 1, 104, '#7f5236');
+  px(0, 128, 320, 52, '#5d4a6e'); for (let y = 128; y < 180; y += 8) for (let x = (y / 8) % 2 * 8; x < 320; x += 16) px(x, y, 8, 8, '#6b5780');
+  // 큰 창
+  px(70, 30, 180, 76, '#2a2f4a'); px(73, 33, 174, 70, o.smog ? '#cdb994' : '#7cc4f2');
+  px(90, 40, 20, 5, '#fff'); px(94, 37, 12, 3, '#fff'); px(200, 44, 24, 5, '#fff'); px(205, 41, 14, 3, '#fff');
+  [[76, 60, 12], [92, 52, 10], [106, 64, 14], [124, 56, 10], [140, 62, 12], [156, 50, 10], [170, 60, 14], [188, 55, 10], [202, 63, 12], [218, 57, 12], [234, 64, 10]].forEach(([x, y, w]) => { px(x, y, w, 86 - y, '#8c95b8'); for (let yy = y + 3; yy < 84; yy += 5) px(x + 3, yy, 2, 2, '#e6ecff'); });
+  // 해, 새
+  px(140, 37, 10, 10, o.smog ? '#e8a35b' : '#ffd84a'); px(138, 39, 14, 6, o.smog ? '#e8a35b' : '#ffd84a');
+  [[120, 44], [127, 41]].forEach(([x, y]) => { px(x, y, 2, 1, '#2a2f4a'); px(x + 2, y + 1, 1, 1, '#2a2f4a'); px(x + 3, y, 2, 1, '#2a2f4a'); });
+  // 풍력 (왼쪽 언덕)
+  px(84, 66, 1, 20, '#f2f2f2'); px(80, 63, 9, 1, '#f2f2f2'); px(84, 60, 1, 6, '#f2f2f2');
+  // 공장 + 굴뚝 연기 (오른쪽)
+  px(196, 72, 26, 14, '#b46a4a'); px(198, 75, 4, 3, '#ffe28a'); px(206, 75, 4, 3, '#ffe28a'); px(214, 75, 4, 3, '#ffe28a');
+  px(214, 58, 4, 14, '#7d8580'); px(214, 58, 4, 2, '#e04848');
+  const sm = o.smog ? '#8a8172' : '#d7dadd'; px(213, 52, 6, 4, sm); px(216, 47, 7, 4, sm); px(220, 42, 8, 4, sm);
+  // 나무
+  px(73, 86, 174, 6, '#4d8fd6'); px(73, 92, 174, 11, '#6fae6a');
+  px(132, 87, 10, 2, '#fff'); px(134, 85, 4, 2, '#e04848'); // 배
+  [[96, 93], [186, 93], [236, 94]].forEach(([x, y]) => { px(x + 2, y + 4, 2, 5, '#6b4a2a'); px(x, y - 1, 6, 6, '#2f8f4a'); px(x + 1, y - 3, 4, 2, '#3aa655'); });
+  if (o.protest) for (let k = 0; k < 6; k++) { const x = 80 + k * 9; px(x, 95, 3, 3, '#f4c9a0'); px(x, 98, 3, 4, '#f7c948'); px(x + 1, 88, 1, 7, '#6b4a2a'); px(x - 1, 84, 6, 5, '#fff'); }
+  px(158, 30, 4, 76, '#2a2f4a');
+  // 장관 + 책상
+  px(150, 74, 22, 32, '#6b3f2a'); person(px, 153, 80, { hair: '#4a3020', long: true });
+  px(96, 104, 130, 6, '#8a5532'); px(100, 110, 122, 22, '#6b3f22'); px(150, 113, 22, 5, '#d4a017');
+  // 보좌관
+  person(px, 246, 82, { hair: '#7a4a2a', suit: '#2a2f4a', tie: '#fff', tablet: true }); px(248, 103, 3, 10, '#2a2f4a'); px(255, 103, 3, 10, '#2a2f4a');
+}
+function icon(cv, k) {
+  cv.width = 11; cv.height = 11; const px = P(cv.getContext('2d'));
+  if (k === 'leaf') { px(3, 2, 6, 6, '#3aa655'); px(2, 4, 2, 4, '#3aa655'); px(5, 3, 1, 6, '#1f6b34'); px(2, 8, 2, 2, '#1f6b34'); }
+  if (k === 'factory') { px(1, 5, 9, 5, '#8c95b8'); px(2, 2, 2, 3, '#e04848'); px(5, 3, 2, 2, '#e04848'); px(2, 7, 2, 2, '#f7c948'); px(6, 7, 2, 2, '#f7c948'); }
+  if (k === 'bulb') { px(3, 1, 5, 5, '#f7c948'); px(2, 2, 7, 3, '#f7c948'); px(4, 6, 3, 2, '#f7c948'); px(4, 8, 3, 2, '#8c95b8'); }
+  if (k === 'chart') { px(1, 7, 2, 3, '#3f8ee8'); px(4, 4, 2, 6, '#3f8ee8'); px(7, 1, 2, 9, '#f7c948'); }
+}
+function topBar(id, v, yr) {
+  const L = [['leaf', '감축', '총량 대비', '#3aa655'], ['factory', '산업', '적자 전환', '#f0a030'], ['bulb', '전기요금', '가구 부담', '#3f8ee8'], ['chart', '감축 신호', '1톤당 부담', '#8a6ad6']];
+  const el = document.getElementById(id);
+  el.innerHTML = L.map(([ic, lb, sm, col], i) => `<div class="box g"><canvas data-ic="${ic}"></canvas><div><p>${lb}<small>${sm}</small></p><div class="seg">${Array.from({ length: 10 }, (_, k) => `<i style="background:${k < v[i] ? col : ''}"></i>`).join('')}</div></div></div>`).join('') + `<div class="box yr">${yr}</div>`;
+  el.querySelectorAll('canvas').forEach((c) => icon(c, c.dataset.ic));
+}
+function card(id, n) {
+  const px = P(document.getElementById(id).getContext('2d'));
+  px(0, 0, 80, 24, '#7cc4f2'); px(0, 17, 80, 7, '#6fae6a'); px(26, 9, 28, 9, '#a8aec4'); [30, 38, 46].forEach((x) => px(x, 3, 4, 6, '#e04848'));
+  for (let k = 0; k < n; k++) { px(58 + (k % 3) * 6, 14 - Math.floor(k / 3) * 3, 5, 3, '#f7c948'); }
+}
+office('c0'); office('c1'); office('c2', { protest: true, smog: true }); office('c3');
+topBar('t1', [5, 5, 5, 5], 2026); topBar('t2', [4, 6, 7, 6], 2028); topBar('t3', [9, 7, 7, 6], 2030);
+card('k1', 0); card('k2', 3); card('k3', 6);
+(() => { const cv = document.getElementById('p1'); const px = P(cv.getContext('2d')); px(0, 0, 16, 16, '#ffd1c4'); person((x, y, w, h, c) => px(x, y + 1, w, h, c), 0, 0, { hair: '#555', suit: '#555b6e', tie: '#f7c948', mad: true }); })();
+document.querySelectorAll('.r canvas').forEach((c) => icon(c, c.dataset.ic));
+</script>
+</body></html>
